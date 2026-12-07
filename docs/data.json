@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:51+09:00",
+ "updated": "2026-12-08T07:44+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -11,6 +11,8 @@
    "status": "ok",
    "lat": 35.7037771,
    "lng": 139.579152,
+   "yomi": "ちんらいてい",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -23,6 +25,8 @@
    "status": "ok",
    "lat": 35.7042905,
    "lng": 139.5803292,
+   "yomi": "ほーぷけんほんぽ",
+   "genre": "ラーメン",
    "notices": [
     {
      "at": "2026-11-25T10:12+09:00",
@@ -45,6 +49,8 @@
    "status": "ok",
    "lat": 35.709267,
    "lng": 139.579575,
+   "yomi": "りゅうか",
+   "genre": "ラーメン",
    "notices": [
     {
      "at": "2026-12-02T10:02+09:00",
@@ -77,6 +83,8 @@
    "status": "ok",
    "lat": 35.704021,
    "lng": 139.582321,
+   "yomi": "はないろもめん",
+   "genre": "ラーメン",
    "notices": [
     {
      "at": "2026-11-30T23:53+09:00",
@@ -99,6 +107,8 @@
    "status": "ok",
    "lat": 35.7057414,
    "lng": 139.577379,
+   "yomi": "はるきや",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -111,6 +121,8 @@
    "status": "ok",
    "lat": 35.701874,
    "lng": 139.581924,
+   "yomi": "どうくつや",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -123,6 +135,8 @@
    "status": "ok",
    "lat": 35.702793,
    "lng": 139.578857,
+   "yomi": "らあめんさわだ",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -135,6 +149,8 @@
    "status": "no_ig",
    "lat": 35.7028586,
    "lng": 139.5795132,
+   "yomi": "つけめんえんじ",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -147,6 +163,8 @@
    "status": "no_ig",
    "lat": 35.701893,
    "lng": 139.581329,
+   "yomi": "らあめんまかぜ",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -159,6 +177,8 @@
    "status": "no_ig",
    "lat": 35.702732,
    "lng": 139.582275,
+   "yomi": "できごころ",
+   "genre": "ラーメン",
    "notices": [],
    "image_post": null
   },
@@ -171,6 +191,8 @@
    "status": "ok",
    "lat": 35.701977,
    "lng": 139.576538,
+   "yomi": "もめんと",
+   "genre": "洋食・イタリアン",
    "notices": [
     {
      "at": "2026-12-04T08:40+09:00",
@@ -193,6 +215,8 @@
    "status": "ok",
    "lat": 35.705109,
    "lng": 139.579102,
+   "yomi": "かぶな",
+   "genre": "和食・寿司",
    "notices": [
     {
      "at": "2026-11-19T16:07+09:00",
@@ -215,6 +239,8 @@
    "status": "ok",
    "lat": 35.705685,
    "lng": 139.577469,
+   "yomi": "りとるすぱいす",
+   "genre": "アジア・カレー",
    "notices": [
     {
      "at": "2026-12-02T15:36+09:00",
@@ -237,6 +263,8 @@
    "status": "unavailable",
    "lat": 35.7017014,
    "lng": 139.5752324,
+   "yomi": "ぱてぃすりーごせき",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -249,6 +277,8 @@
    "status": "ok",
    "lat": 35.7038244,
    "lng": 139.5822872,
+   "yomi": "ばーふぉーと",
+   "genre": "居酒屋・バー",
    "notices": [
     {
      "at": "2026-11-24T19:31+09:00",
@@ -271,6 +301,8 @@
    "status": "unavailable",
    "lat": 35.6976914,
    "lng": 139.5700511,
+   "yomi": "かふぇきちじょうじどおり",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -283,6 +315,8 @@
    "status": "ok",
    "lat": 35.709312,
    "lng": 139.574066,
+   "yomi": "りりあん",
+   "genre": "パン・スイーツ",
    "notices": [
     {
      "at": "2026-12-03T14:09+09:00",
@@ -341,6 +375,8 @@
    "status": "ok",
    "lat": 35.705971,
    "lng": 139.581039,
+   "yomi": "もじょかふぇ",
+   "genre": "カフェ",
    "notices": [
     {
      "at": "2026-11-18T10:08+09:00",
@@ -366,6 +402,8 @@
    "status": "ok",
    "lat": 35.706295,
    "lng": 139.575851,
+   "yomi": "ぷぷっためっつぁ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -378,6 +416,8 @@
    "status": "ok",
    "lat": 35.705734,
    "lng": 139.567535,
+   "yomi": "うみねこやまねこ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -390,6 +430,8 @@
    "status": "ok",
    "lat": 35.709343,
    "lng": 139.574478,
+   "yomi": "つばめまるくと",
+   "genre": "雑貨・古着・ほか",
    "notices": [
     {
      "at": "2026-11-28T10:17+09:00",
@@ -439,6 +481,8 @@
    "status": "ok",
    "lat": 35.7051036,
    "lng": 139.5759021,
+   "yomi": "ぷくぷく",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -451,6 +495,8 @@
    "status": "ok",
    "lat": 35.701252,
    "lng": 139.583237,
+   "yomi": "あんじーる",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -463,6 +509,8 @@
    "status": "ok",
    "lat": 35.703712,
    "lng": 139.583771,
+   "yomi": "たまや",
+   "genre": "ラーメン",
    "notices": [
     {
      "at": "2026-11-27T12:01+09:00",
@@ -485,6 +533,8 @@
    "status": "ok",
    "lat": 35.704403,
    "lng": 139.582169,
+   "yomi": "ぼいる",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -497,6 +547,8 @@
    "status": "ok",
    "lat": 35.7109052,
    "lng": 139.5776262,
+   "yomi": "みずいろのはな",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -509,6 +561,8 @@
    "status": "ok",
    "lat": 35.703468,
    "lng": 139.582108,
+   "yomi": "かふぇくしん",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -521,6 +575,8 @@
    "status": "ok",
    "lat": 35.704525,
    "lng": 139.577052,
+   "yomi": "おーばーこーひーはぶ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -533,6 +589,8 @@
    "status": "ok",
    "lat": 35.70143,
    "lng": 139.580705,
+   "yomi": "かふぇるみえーる",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -545,6 +603,8 @@
    "status": "ok",
    "lat": 35.703941,
    "lng": 139.579391,
+   "yomi": "もあかふぇあんどばー",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -557,6 +617,8 @@
    "status": "ok",
    "lat": 35.699825,
    "lng": 139.592148,
+   "yomi": "おかしのいえ",
+   "genre": "パン・スイーツ",
    "notices": [
     {
      "at": "2026-11-30T17:40+09:00",
@@ -579,6 +641,8 @@
    "status": "ok",
    "lat": 35.705543,
    "lng": 139.580682,
+   "yomi": "りんで",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -591,6 +655,8 @@
    "status": "ok",
    "lat": 35.704521,
    "lng": 139.57782,
+   "yomi": "びえい",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -603,6 +669,8 @@
    "status": "ok",
    "lat": 35.705013,
    "lng": 139.57933,
+   "yomi": "らぱん",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -615,6 +683,8 @@
    "status": "ok",
    "lat": 35.703472,
    "lng": 139.582306,
+   "yomi": "きっしょう",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -627,6 +697,8 @@
    "status": "ok",
    "lat": 35.7025058,
    "lng": 139.5793152,
+   "yomi": "ちきんれっぐ",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -639,6 +711,8 @@
    "status": "ok",
    "lat": 35.7065321,
    "lng": 139.5814296,
+   "yomi": "おにくきちじょうじしょくどう",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -651,6 +725,8 @@
    "status": "ok",
    "lat": 35.704189,
    "lng": 139.575775,
+   "yomi": "まめぞう",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -663,6 +739,8 @@
    "status": "ok",
    "lat": 35.70162,
    "lng": 139.57645,
+   "yomi": "すしといろ",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -675,6 +753,8 @@
    "status": "ok",
    "lat": 35.704521,
    "lng": 139.57782,
+   "yomi": "みにふぃるむ",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -687,6 +767,8 @@
    "status": "ok",
    "lat": 35.704868,
    "lng": 139.571289,
+   "yomi": "たいやきそら",
+   "genre": "パン・スイーツ",
    "notices": [
     {
      "at": "2026-12-06T09:22+09:00",
@@ -745,6 +827,8 @@
    "status": "ok",
    "lat": 35.705491,
    "lng": 139.5817092,
+   "yomi": "こいこい",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -757,6 +841,8 @@
    "status": "ok",
    "lat": 35.7007381,
    "lng": 139.578431,
+   "yomi": "びすとろりょう",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -769,6 +855,8 @@
    "status": "ok",
    "lat": 35.712692,
    "lng": 139.582047,
+   "yomi": "きっさおおねこ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -781,6 +869,8 @@
    "status": "ok",
    "lat": 35.704727,
    "lng": 139.575043,
+   "yomi": "ちるとこ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -793,6 +883,8 @@
    "status": "ok",
    "lat": 35.7046944,
    "lng": 139.5741389,
+   "yomi": "くうそうがいかふぇ",
+   "genre": "カフェ",
    "notices": [
     {
      "at": "2026-12-06T20:08+09:00",
@@ -815,6 +907,8 @@
    "status": "ok",
    "lat": 35.7046181,
    "lng": 139.5742046,
+   "yomi": "くうそうがいざっかてん",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -827,6 +921,8 @@
    "status": "ok",
    "lat": 35.702084,
    "lng": 139.576276,
+   "yomi": "いお",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -839,6 +935,8 @@
    "status": "ok",
    "lat": 35.705166,
    "lng": 139.581132,
+   "yomi": "まる",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -851,6 +949,8 @@
    "status": "ok",
    "lat": 35.703793,
    "lng": 139.578842,
+   "yomi": "みのたけ",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -863,6 +963,8 @@
    "status": "ok",
    "lat": 35.705017,
    "lng": 139.581863,
+   "yomi": "ぶぎー",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -875,6 +977,8 @@
    "status": "ok",
    "lat": 35.705417,
    "lng": 139.5805737,
+   "yomi": "はましょう",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -887,6 +991,8 @@
    "status": "ok",
    "lat": 35.704354,
    "lng": 139.57986,
+   "yomi": "ぱとわーる",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -899,6 +1005,8 @@
    "status": "ok",
    "lat": 35.703847,
    "lng": 139.576648,
+   "yomi": "もんたな",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -911,6 +1019,8 @@
    "status": "ok",
    "lat": 35.703265,
    "lng": 139.5853798,
+   "yomi": "はてぃふなっとのざっかやさん",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -923,6 +1033,8 @@
    "status": "ok",
    "lat": 35.703941,
    "lng": 139.575668,
+   "yomi": "いういえとうきょう",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -935,6 +1047,8 @@
    "status": "ok",
    "lat": 35.70845,
    "lng": 139.577438,
+   "yomi": "しっぽ",
+   "genre": "カフェ",
    "notices": [
     {
      "at": "2026-12-01T12:50+09:00",
@@ -984,6 +1098,8 @@
    "status": "ok",
    "lat": 35.704449,
    "lng": 139.57486,
+   "yomi": "とらしー",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -996,6 +1112,8 @@
    "status": "ok",
    "lat": 35.700699,
    "lng": 139.584549,
+   "yomi": "つみくさ",
+   "genre": "雑貨・古着・ほか",
    "notices": [
     {
      "at": "2026-12-03T15:57+09:00",
@@ -1018,6 +1136,8 @@
    "status": "ok",
    "lat": 35.708019,
    "lng": 139.577499,
+   "yomi": "あんどうこーひー",
+   "genre": "カフェ",
    "notices": [
     {
      "at": "2026-12-05T19:27+09:00",
@@ -1040,6 +1160,8 @@
    "status": "ok",
    "lat": 35.7052,
    "lng": 139.569092,
+   "yomi": "あめのきなこーひー",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -1052,6 +1174,8 @@
    "status": "ok",
    "lat": 35.702732,
    "lng": 139.582275,
+   "yomi": "うぇる",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1064,6 +1188,8 @@
    "status": "ok",
    "lat": 35.702198,
    "lng": 139.57663,
+   "yomi": "ばーうび",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1076,6 +1202,8 @@
    "status": "ok",
    "lat": 35.7037267,
    "lng": 139.5822255,
+   "yomi": "ばーうぃず",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1088,6 +1216,8 @@
    "status": "ok",
    "lat": 35.703987,
    "lng": 139.579132,
+   "yomi": "はもにかくいな",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1100,6 +1230,8 @@
    "status": "ok",
    "lat": 35.703918,
    "lng": 139.578979,
+   "yomi": "ばいんみーさんどいっち",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1112,6 +1244,8 @@
    "status": "ok",
    "lat": 35.70395,
    "lng": 139.579,
+   "yomi": "ここなっつ",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1124,6 +1258,8 @@
    "status": "ok",
    "lat": 35.7059415,
    "lng": 139.5778944,
+   "yomi": "もがめしょくどう",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1136,6 +1272,8 @@
    "status": "ok",
    "lat": 35.706451,
    "lng": 139.578308,
+   "yomi": "てんぷらむらやま",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1148,6 +1286,8 @@
    "status": "ok",
    "lat": 35.7040279,
    "lng": 139.5796338,
+   "yomi": "びおでぃなみ",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -1160,6 +1300,8 @@
    "status": "ok",
    "lat": 35.7008859,
    "lng": 139.5784952,
+   "yomi": "ざぱっしょん",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -1172,6 +1314,8 @@
    "status": "ok",
    "lat": 35.7106887,
    "lng": 139.5720747,
+   "yomi": "ままずだいなー",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -1184,6 +1328,8 @@
    "status": "ok",
    "lat": 35.702671,
    "lng": 139.577881,
+   "yomi": "おもうつぼ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1196,6 +1342,8 @@
    "status": "ok",
    "lat": 35.701183,
    "lng": 139.58345,
+   "yomi": "くーぷ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1208,6 +1356,8 @@
    "status": "ok",
    "lat": 35.705364,
    "lng": 139.577423,
+   "yomi": "ふろりだせかいしてん",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1220,6 +1370,8 @@
    "status": "ok",
    "lat": 35.7014672,
    "lng": 139.5787922,
+   "yomi": "りとるぶらざーず",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1232,6 +1384,8 @@
    "status": "ok",
    "lat": 35.705479,
    "lng": 139.572266,
+   "yomi": "りる",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1244,6 +1398,8 @@
    "status": "ok",
    "lat": 35.701496,
    "lng": 139.578659,
+   "yomi": "はるへび",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1256,6 +1412,8 @@
    "status": "ok",
    "lat": 35.705219,
    "lng": 139.573212,
+   "yomi": "すぬーず",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1268,6 +1426,8 @@
    "status": "ok",
    "lat": 35.705875,
    "lng": 139.577744,
+   "yomi": "しねんしす",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1280,6 +1440,8 @@
    "status": "ok",
    "lat": 35.7026392,
    "lng": 139.5787027,
+   "yomi": "やきとりやてら",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1292,6 +1454,8 @@
    "status": "ok",
    "lat": 35.7042083,
    "lng": 139.5816999,
+   "yomi": "やきとりしょうちゃん",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1304,6 +1468,8 @@
    "status": "ok",
    "lat": 35.7052087,
    "lng": 139.573125,
+   "yomi": "ぶっくるーむ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1316,6 +1482,8 @@
    "status": "ok",
    "lat": 35.7058371,
    "lng": 139.5739895,
+   "yomi": "きき",
+   "genre": "カフェ",
    "notices": [
     {
      "at": "2026-11-30T18:56+09:00",
@@ -1338,6 +1506,8 @@
    "status": "ok",
    "lat": 35.7087203,
    "lng": 139.5809103,
+   "yomi": "ひまりや",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1350,6 +1520,8 @@
    "status": "ok",
    "lat": 35.7036478,
    "lng": 139.5825542,
+   "yomi": "あすとろ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -1362,6 +1534,8 @@
    "status": "ok",
    "lat": 35.704849,
    "lng": 139.583313,
+   "yomi": "にっち",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1374,6 +1548,8 @@
    "status": "ok",
    "lat": 35.7025939,
    "lng": 139.5794642,
+   "yomi": "たらばや",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1386,6 +1562,8 @@
    "status": "ok",
    "lat": 35.7009809,
    "lng": 139.5786788,
+   "yomi": "みうら",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1398,6 +1576,8 @@
    "status": "ok",
    "lat": 35.7018005,
    "lng": 139.5760472,
+   "yomi": "わこん",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1410,6 +1590,8 @@
    "status": "ok",
    "lat": 35.7020061,
    "lng": 139.5790601,
+   "yomi": "しーくんのべーぐるやさん",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -1422,6 +1604,8 @@
    "status": "ok",
    "lat": 35.703461,
    "lng": 139.581909,
+   "yomi": "きちじょうじどんぶり",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1434,6 +1618,8 @@
    "status": "ok",
    "lat": 35.7024377,
    "lng": 139.5767621,
+   "yomi": "でさりーた",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1446,6 +1632,8 @@
    "status": "ok",
    "lat": 35.7039417,
    "lng": 139.578157,
+   "yomi": "みょうじんまる",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1458,6 +1646,8 @@
    "status": "ok",
    "lat": 35.702793,
    "lng": 139.578857,
+   "yomi": "ふーぱおさかば",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1470,6 +1660,8 @@
    "status": "ok",
    "lat": 35.7056214,
    "lng": 139.5771999,
+   "yomi": "びいどろ",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -1482,6 +1674,8 @@
    "status": "ok",
    "lat": 35.7038487,
    "lng": 139.5787713,
+   "yomi": "やきにくえん",
+   "genre": "焼肉・肉",
    "notices": [],
    "image_post": null
   },
@@ -1494,6 +1688,8 @@
    "status": "ok",
    "lat": 35.7028466,
    "lng": 139.5782959,
+   "yomi": "くぅーちゃい",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1506,6 +1702,8 @@
    "status": "ok",
    "lat": 35.7040833,
    "lng": 139.5795088,
+   "yomi": "きんぐさいあむ",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1518,6 +1716,8 @@
    "status": "ok",
    "lat": 35.7050289,
    "lng": 139.5809466,
+   "yomi": "すあ",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1530,6 +1730,8 @@
    "status": "ok",
    "lat": 35.705109,
    "lng": 139.579102,
+   "yomi": "さでっくとうきょう",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -1542,6 +1744,8 @@
    "status": "ok",
    "lat": 35.7031424,
    "lng": 139.5772546,
+   "yomi": "いぶきうどん",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1554,6 +1758,8 @@
    "status": "ok",
    "lat": 35.703491,
    "lng": 139.579056,
+   "yomi": "しまうまばーがー",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -1566,6 +1772,8 @@
    "status": "ok",
    "lat": 35.7061463,
    "lng": 139.5785282,
+   "yomi": "さーどばーあんどぐりる",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -1578,6 +1786,8 @@
    "status": "ok",
    "lat": 35.7047901,
    "lng": 139.5800431,
+   "yomi": "ふたご",
+   "genre": "焼肉・肉",
    "notices": [],
    "image_post": null
   },
@@ -1590,6 +1800,8 @@
    "status": "ok",
    "lat": 35.702812,
    "lng": 139.578629,
+   "yomi": "やきにくほるもんやだん",
+   "genre": "焼肉・肉",
    "notices": [],
    "image_post": null
   },
@@ -1602,6 +1814,8 @@
    "status": "ok",
    "lat": 35.7016923,
    "lng": 139.5824547,
+   "yomi": "きちじょうじほるもん",
+   "genre": "焼肉・肉",
    "notices": [],
    "image_post": null
   },
@@ -1614,6 +1828,8 @@
    "status": "ok",
    "lat": 35.704418,
    "lng": 139.576935,
+   "yomi": "やきにくみゆきえん",
+   "genre": "焼肉・肉",
    "notices": [],
    "image_post": null
   },
@@ -1626,6 +1842,8 @@
    "status": "ok",
    "lat": 35.7041446,
    "lng": 139.5798293,
+   "yomi": "ぷらっとすたんどもと",
+   "genre": "居酒屋・バー",
    "notices": [
     {
      "at": "2026-12-02T13:47+09:00",
@@ -1648,6 +1866,8 @@
    "status": "ok",
    "lat": 35.7054948,
    "lng": 139.5771327,
+   "yomi": "いざかやこん",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1660,6 +1880,8 @@
    "status": "ok",
    "lat": 35.7035048,
    "lng": 139.583131,
+   "yomi": "てばっぷす",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": {
     "at": "2026-12-06T21:52+09:00",
@@ -1675,6 +1897,8 @@
    "status": "ok",
    "lat": 35.7042788,
    "lng": 139.5810586,
+   "yomi": "わるつ",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1687,6 +1911,8 @@
    "status": "ok",
    "lat": 35.7052312,
    "lng": 139.572947,
+   "yomi": "はばなむーん",
+   "genre": "居酒屋・バー",
    "notices": [
     {
      "at": "2026-12-06T09:45+09:00",
@@ -1718,6 +1944,8 @@
    "status": "ok",
    "lat": 35.70618,
    "lng": 139.58118,
+   "yomi": "みらいにほんしゅてん",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -1730,6 +1958,8 @@
    "status": "ok",
    "lat": 35.7041217,
    "lng": 139.579276,
+   "yomi": "すしさかばくらや",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -1742,6 +1972,8 @@
    "status": "ok",
    "lat": 35.703865,
    "lng": 139.573868,
+   "yomi": "あんてぃーくすえでゅこ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1754,6 +1986,8 @@
    "status": "ok",
    "lat": 35.711121,
    "lng": 139.568268,
+   "yomi": "ふぉぐ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1766,6 +2000,8 @@
    "status": "ok",
    "lat": 35.7039393,
    "lng": 139.573299,
+   "yomi": "るいす",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1778,6 +2014,8 @@
    "status": "ok",
    "lat": 35.701042,
    "lng": 139.578598,
+   "yomi": "とりっぷびんてーじ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1790,6 +2028,8 @@
    "status": "ok",
    "lat": 35.700829,
    "lng": 139.578339,
+   "yomi": "どらせな",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1802,6 +2042,8 @@
    "status": "ok",
    "lat": 35.7047953,
    "lng": 139.582803,
+   "yomi": "ゔぁだあんてぃーくす",
+   "genre": "雑貨・古着・ほか",
    "notices": [
     {
      "at": "2026-12-01T00:02+09:00",
@@ -1824,6 +2066,8 @@
    "status": "ok",
    "lat": 35.7046624,
    "lng": 139.5750902,
+   "yomi": "おんぞ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1836,6 +2080,8 @@
    "status": "ok",
    "lat": 35.704269,
    "lng": 139.582184,
+   "yomi": "ろる",
+   "genre": "雑貨・古着・ほか",
    "notices": [
     {
      "at": "2026-12-07T15:15+09:00",
@@ -1858,6 +2104,8 @@
    "status": "ok",
    "lat": 35.703699,
    "lng": 139.5791065,
+   "yomi": "うえすたん",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1870,6 +2118,8 @@
    "status": "ok",
    "lat": 35.7078203,
    "lng": 139.5777699,
+   "yomi": "ぷれすきるしょこらとりー",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -1882,6 +2132,8 @@
    "status": "ok",
    "lat": 35.7045922,
    "lng": 139.5746931,
+   "yomi": "てぃーすたんどはっぱ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -1894,6 +2146,8 @@
    "status": "ok",
    "lat": 35.701973,
    "lng": 139.578033,
+   "yomi": "よるくれーぷぴぃす",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -1906,6 +2160,8 @@
    "status": "ok",
    "lat": 35.7009359,
    "lng": 139.5832748,
+   "yomi": "うりとらじぃま",
+   "genre": "居酒屋・バー",
    "notices": [
     {
      "at": "2026-12-02T14:58+09:00",
@@ -1928,6 +2184,8 @@
    "status": "ok",
    "lat": 35.700958,
    "lng": 139.578445,
+   "yomi": "ざっつらいふ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1940,6 +2198,8 @@
    "status": "unavailable",
    "lat": 35.7050167,
    "lng": 139.583798,
+   "yomi": "すもーるのじっけん",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -1952,6 +2212,8 @@
    "status": "unavailable",
    "lat": 35.7039666,
    "lng": 139.5760071,
+   "yomi": "しゃったーず",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -1964,6 +2226,8 @@
    "status": "unavailable",
    "lat": 35.705055,
    "lng": 139.573242,
+   "yomi": "きいこすとあ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1976,6 +2240,8 @@
    "status": "unavailable",
    "lat": 35.7051399,
    "lng": 139.57331,
+   "yomi": "ろけっと",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -1988,6 +2254,8 @@
    "status": "unavailable",
    "lat": 35.7055039,
    "lng": 139.5726546,
+   "yomi": "あとりえこわん",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -2000,6 +2268,8 @@
    "status": "unavailable",
    "lat": 35.7054197,
    "lng": 139.5808415,
+   "yomi": "ぷぷけあ",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -2012,6 +2282,8 @@
    "status": "unavailable",
    "lat": 35.698922,
    "lng": 139.576922,
+   "yomi": "ぺぱかふぇふぉれすと",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2024,6 +2296,8 @@
    "status": "unavailable",
    "lat": 35.70158,
    "lng": 139.576385,
+   "yomi": "にど",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2036,6 +2310,8 @@
    "status": "unavailable",
    "lat": 35.6935531,
    "lng": 139.5716174,
+   "yomi": "みつばかふぇ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2048,6 +2324,8 @@
    "status": "unavailable",
    "lat": 35.7000447,
    "lng": 139.5779127,
+   "yomi": "いのか",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2060,6 +2338,8 @@
    "status": "unavailable",
    "lat": 35.7016079,
    "lng": 139.5763085,
+   "yomi": "おーしーとうきょう",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2072,6 +2352,8 @@
    "status": "unavailable",
    "lat": 35.704144,
    "lng": 139.585999,
+   "yomi": "ぎゃらりーいろ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -2084,6 +2366,8 @@
    "status": "unavailable",
    "lat": 35.700367,
    "lng": 139.578888,
+   "yomi": "ぎゃらりーかい",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -2096,6 +2380,8 @@
    "status": "unavailable",
    "lat": 35.7041536,
    "lng": 139.5785855,
+   "yomi": "きくや",
+   "genre": "パン・スイーツ",
    "notices": [],
    "image_post": null
   },
@@ -2108,6 +2394,8 @@
    "status": "unavailable",
    "lat": 35.7047647,
    "lng": 139.5779549,
+   "yomi": "さんゆうきょ",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -2120,6 +2408,8 @@
    "status": "unavailable",
    "lat": 35.7032186,
    "lng": 139.5852559,
+   "yomi": "はてぃふなっと",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2132,6 +2422,8 @@
    "status": "unavailable",
    "lat": 35.7044875,
    "lng": 139.5798989,
+   "yomi": "すしてんぷらいわい",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -2144,6 +2436,8 @@
    "status": "unavailable",
    "lat": 35.7036233,
    "lng": 139.5838259,
+   "yomi": "ぺっぷすぱにっしゅばー",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -2156,6 +2450,8 @@
    "status": "unavailable",
    "lat": 35.7068898,
    "lng": 139.5793821,
+   "yomi": "やおやばる",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -2168,6 +2464,8 @@
    "status": "unavailable",
    "lat": 35.7025044,
    "lng": 139.5793336,
+   "yomi": "ぐりーんぐりーん",
+   "genre": "アジア・カレー",
    "notices": [],
    "image_post": null
   },
@@ -2180,6 +2478,8 @@
    "status": "unavailable",
    "lat": 35.7049611,
    "lng": 139.5786888,
+   "yomi": "もあじゃず",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -2192,6 +2492,8 @@
    "status": "unavailable",
    "lat": 35.7037867,
    "lng": 139.5822855,
+   "yomi": "おときちめぐ",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -2204,6 +2506,8 @@
    "status": "unavailable",
    "lat": 35.705181,
    "lng": 139.578827,
+   "yomi": "すくらっち",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2216,6 +2520,8 @@
    "status": "unavailable",
    "lat": 35.7028538,
    "lng": 139.5789387,
+   "yomi": "でいどりーむ",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -2228,6 +2534,8 @@
    "status": "unavailable",
    "lat": 35.70459,
    "lng": 139.577469,
+   "yomi": "ひゃくねん",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -2240,6 +2548,8 @@
    "status": "unavailable",
    "lat": 35.7038139,
    "lng": 139.5763237,
+   "yomi": "うぃずぱでぃ",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   },
@@ -2252,6 +2562,8 @@
    "status": "unavailable",
    "lat": 35.7012638,
    "lng": 139.5782395,
+   "yomi": "いのかしらしるべえ",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -2264,6 +2576,8 @@
    "status": "unavailable",
    "lat": 35.7038002,
    "lng": 139.5763242,
+   "yomi": "きちじょうじかふぇ",
+   "genre": "カフェ",
    "notices": [],
    "image_post": null
   },
@@ -2276,6 +2590,8 @@
    "status": "unavailable",
    "lat": 35.705742,
    "lng": 139.578552,
+   "yomi": "さぶろ",
+   "genre": "雑貨・古着・ほか",
    "notices": [],
    "image_post": null
   },
@@ -2288,6 +2604,8 @@
    "status": "unavailable",
    "lat": 35.7017284,
    "lng": 139.5817679,
+   "yomi": "とんき",
+   "genre": "和食・寿司",
    "notices": [],
    "image_post": null
   },
@@ -2300,6 +2618,8 @@
    "status": "unavailable",
    "lat": 35.7041817,
    "lng": 139.579336,
+   "yomi": "じげもんとん",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -2312,6 +2632,8 @@
    "status": "unavailable",
    "lat": 35.706127,
    "lng": 139.581116,
+   "yomi": "いざかやたび",
+   "genre": "居酒屋・バー",
    "notices": [],
    "image_post": null
   },
@@ -2324,6 +2646,8 @@
    "status": "unavailable",
    "lat": 35.7028404,
    "lng": 139.5790892,
+   "yomi": "さるゔぁ",
+   "genre": "洋食・イタリアン",
    "notices": [],
    "image_post": null
   }
