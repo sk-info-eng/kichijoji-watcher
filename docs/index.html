@@ -7,7 +7,9 @@
 <title>吉祥寺 臨時休業ウォッチャー</title>
 <meta name="description" content="吉祥寺の個人店の臨時休業・時短・売り切れのお知らせを毎日まとめてチェック">
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="vendor/MarkerCluster.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header>
@@ -16,11 +18,17 @@
 </header>
 <nav>
   <button id="tab-fav" class="tab active">★ お気に入り</button>
-  <button id="tab-all" class="tab">すべてのお店</button>
+  <button id="tab-all" class="tab">あいうえお順（全店）</button>
   <button id="tab-help" class="tab">🔔 通知の受け取り方</button>
 </nav>
 <main>
-  <div id="map"></div>
+  <div id="tools">
+    <div class="search"><input id="q" type="search" placeholder="🔍 店名で探す（例：ラーメン、カフェ、ひまり）" autocomplete="off" enterkeyhint="search"><button id="q-clear" aria-label="消す" hidden>✕</button></div>
+    <div id="chips" class="chips"></div>
+    <div id="count" class="muted"></div>
+  </div>
+  <div id="map-wrap"><div id="map"></div><button id="map-big" class="map-btn" title="地図を大きく">⤢ 大きく</button></div>
+  <div id="kana" class="kana"></div>
   <section id="list"></section>
   <section id="help" hidden>
     <h2>スマホに通知を届ける（無料）</h2>
@@ -42,6 +50,7 @@
 </main>
 <div id="toast" hidden></div>
 <script src="vendor/leaflet.js"></script>
-<script src="app.js?v=3"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
