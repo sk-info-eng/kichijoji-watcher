@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:57+09:00",
+ "updated": "2026-12-07T23:31+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -9,10 +9,10 @@
    "x": "chinraitei",
    "topic": "kjwatch7q-chinraitei",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": 35.7037771,
-   "lng": 139.579152
+   "lng": 139.579152,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "hopekenhonpo",
@@ -21,6 +21,8 @@
    "x": "hopekenhonpo",
    "topic": "kjwatch7q-hopekenhonpo",
    "status": "ok",
+   "lat": 35.7042905,
+   "lng": 139.5803292,
    "notices": [
     {
      "at": "2026-11-25T10:12+09:00",
@@ -32,9 +34,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.7042905,
-   "lng": 139.5803292
+   "image_post": null
   },
   {
    "id": "kichijoji_ryuka",
@@ -43,7 +43,18 @@
    "x": "kichijojiryuka",
    "topic": "kjwatch7q-kichijoji_ryuka",
    "status": "ok",
+   "lat": 35.709267,
+   "lng": 139.579575,
    "notices": [
+    {
+     "at": "2026-12-02T10:02+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "⛄🎄✨龍華 12月の営業カレンダーです。✨🎄✨\n今年も残すところあと1か月ですね。\n12月は特別営業日もございますので、カレンダーをご確認ください。\nあと1組のところは、先着順にて受付終了します。\n\n昼の部は、白い日に通常営業しております。 夜の部は前日までの完全予約制です。\n\n年末は30日・31日を冬季休業とさせていただきますので、年内の営業は25日(金)にて終了になります。\n\n営業日が少なく、ご不便をおかけしますが、どうぞよろしくお",
+     "url": "https://www.instagram.com/p/DgbVCjvzNxf/",
+     "channel": "ig_feed"
+    },
     {
      "at": "2026-11-25T07:40+09:00",
      "kinds": [
@@ -55,9 +66,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.709267,
-   "lng": 139.579575
+   "image_post": null
   },
   {
    "id": "8716_momen",
@@ -66,6 +75,8 @@
    "x": null,
    "topic": "kjwatch7q-8716_momen",
    "status": "ok",
+   "lat": 35.704021,
+   "lng": 139.582321,
    "notices": [
     {
      "at": "2026-11-30T23:53+09:00",
@@ -77,9 +88,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.704021,
-   "lng": 139.582321
+   "image_post": null
   },
   {
    "id": "ogikubochukasoba_harukiya",
@@ -88,10 +97,10 @@
    "x": null,
    "topic": "kjwatch7q-ogikubochukasoba_harukiya",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": 35.7057414,
-   "lng": 139.577379
+   "lng": 139.577379,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "dokutsuya_2003",
@@ -100,10 +109,10 @@
    "x": "dokutsuya2003",
    "topic": "kjwatch7q-dokutsuya_2003",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": 35.701874,
-   "lng": 139.581924
+   "lng": 139.581924,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "ra_mensawada",
@@ -112,10 +121,10 @@
    "x": null,
    "topic": "kjwatch7q-ra_mensawada",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": 35.702793,
-   "lng": 139.578857
+   "lng": 139.578857,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "sd7d0d44def",
@@ -124,10 +133,10 @@
    "x": null,
    "topic": "kjwatch7q-sd7d0d44def",
    "status": "no_ig",
-   "notices": [],
-   "image_post": null,
    "lat": 35.7028586,
-   "lng": 139.5795132
+   "lng": 139.5795132,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "scafe2957db",
@@ -136,10 +145,10 @@
    "x": null,
    "topic": "kjwatch7q-scafe2957db",
    "status": "no_ig",
-   "notices": [],
-   "image_post": null,
    "lat": 35.701893,
-   "lng": 139.581329
+   "lng": 139.581329,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "s26d9efd73b",
@@ -148,10 +157,10 @@
    "x": null,
    "topic": "kjwatch7q-s26d9efd73b",
    "status": "no_ig",
-   "notices": [],
-   "image_post": null,
    "lat": 35.702732,
-   "lng": 139.582275
+   "lng": 139.582275,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "momento_italian",
@@ -160,6 +169,8 @@
    "x": null,
    "topic": "kjwatch7q-momento_italian",
    "status": "ok",
+   "lat": 35.701977,
+   "lng": 139.576538,
    "notices": [
     {
      "at": "2026-12-04T08:40+09:00",
@@ -171,9 +182,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.701977,
-   "lng": 139.576538
+   "image_post": null
   },
   {
    "id": "kabuna_kichijoji",
@@ -182,6 +191,8 @@
    "x": null,
    "topic": "kjwatch7q-kabuna_kichijoji",
    "status": "ok",
+   "lat": 35.705109,
+   "lng": 139.579102,
    "notices": [
     {
      "at": "2026-11-19T16:07+09:00",
@@ -193,9 +204,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.705109,
-   "lng": 139.579102
+   "image_post": null
   },
   {
    "id": "littlespice_kichijoji",
@@ -204,6 +213,8 @@
    "x": null,
    "topic": "kjwatch7q-littlespice_kichijoji",
    "status": "ok",
+   "lat": 35.705685,
+   "lng": 139.577469,
    "notices": [
     {
      "at": "2026-12-02T15:36+09:00",
@@ -215,9 +226,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.705685,
-   "lng": 139.577469
+   "image_post": null
   },
   {
    "id": "patisserie_salon_de_the_goseki",
@@ -226,10 +235,10 @@
    "x": null,
    "topic": "kjwatch7q-patisserie_salon_de_the_goseki",
    "status": "unavailable",
-   "notices": [],
-   "image_post": null,
    "lat": 35.7017014,
-   "lng": 139.5752324
+   "lng": 139.5752324,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "bar_fort",
@@ -238,6 +247,8 @@
    "x": null,
    "topic": "kjwatch7q-bar_fort",
    "status": "ok",
+   "lat": 35.7038244,
+   "lng": 139.5822872,
    "notices": [
     {
      "at": "2026-11-24T19:31+09:00",
@@ -249,9 +260,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.7038244,
-   "lng": 139.5822872
+   "image_post": null
   },
   {
    "id": "cafekichijojidori",
@@ -260,10 +269,10 @@
    "x": null,
    "topic": "kjwatch7q-cafekichijojidori",
    "status": "unavailable",
-   "notices": [],
-   "image_post": null,
    "lat": null,
-   "lng": null
+   "lng": null,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "rizriant",
@@ -272,7 +281,18 @@
    "x": null,
    "topic": "kjwatch7q-rizriant",
    "status": "ok",
+   "lat": 35.709312,
+   "lng": 139.574066,
    "notices": [
+    {
+     "at": "2026-12-03T14:09+09:00",
+     "kinds": [
+      "時短"
+     ],
+     "text": "・\n・\n・\n12月のカレンダーです🎅\n\n明日から14日まで、喫茶のコーヒー類20%OFFのコーヒーフェアやります☕️\n\n18日から25日はクリスマス営業となりますので、喫茶はお休みです🎅\n\n12月は夜営業はやりませんので、25日までの営業日は11時から18時となります。\n\n29.30日は17時閉店、31日は15時閉店となります。\n\n年始は1日と2日がお休み、3日は特別営業、4日から6日休んで7日から通常営業となります。\n\n3日は、ご用意",
+     "url": "https://www.instagram.com/p/DgeVMgvv9wD/",
+     "channel": "ig_feed"
+    },
     {
      "at": "2026-11-28T11:02+09:00",
      "kinds": [
@@ -308,20 +328,9 @@
      "text": "・\n・\n・\n晴れても寒いですね🌞\nクリスマスケーキのご予約はほぼ埋まっております。\n24.25日は全てのケーキ完売です。\n19.20日はチーズケーキ以外1〜2台くらい枠が空いてます。\n12月の定休日以外でしたらいつでも作れますので、早めのクリスマスパーティーなどの予定のある方ぜひ🎅\n明日で全てのご予約の受付を終了しますので、ご検討中の方はお早めにご予約ください。\nご予約は、店頭かお電話でのみの受付となります。\nメールなどでのご予約は受け",
      "url": "https://www.instagram.com/p/DgBr3WXmRN1/",
      "channel": "ig_feed"
-    },
-    {
-     "at": "2026-11-21T10:55+09:00",
-     "kinds": [
-      "売り切れ"
-     ],
-     "text": "・\n・\n・\n昨日3箱限定で販売したお取り寄せのチーズテリーヌは完売しました🧀\nありがとうございます😊\n\nクリスマスケーキのご予約はほぼ埋まっております。\n24.25日は全てのケーキ完売です。\n11月23日（月）で全てのご予約の受付を終了しますので、ご検討中の方はお早めにご予約ください。\nご予約は、店頭かお電話でのみの受付となります。\nメールなどでのご予約は受け付けておりません。\nご予約予定の方は、【クリスマスケーキのご予約について】の投",
-     "url": "https://www.instagram.com/p/Df_GX-qGa8O/",
-     "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.709312,
-   "lng": 139.574066
+   "image_post": null
   },
   {
    "id": "mojocafebluesodyssey",
@@ -330,6 +339,8 @@
    "x": null,
    "topic": "kjwatch7q-mojocafebluesodyssey",
    "status": "ok",
+   "lat": 35.705971,
+   "lng": 139.581039,
    "notices": [
     {
      "at": "2026-11-18T10:08+09:00",
@@ -344,9 +355,7 @@
    "image_post": {
     "at": "2026-12-04T17:52+09:00",
     "url": "https://www.instagram.com/p/DghUceXk-Sj/"
-   },
-   "lat": 35.705971,
-   "lng": 139.581039
+   }
   },
   {
    "id": "puputtaa_metsa",
@@ -355,10 +364,10 @@
    "x": null,
    "topic": "kjwatch7q-puputtaa_metsa",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": 35.706295,
-   "lng": 139.575851
+   "lng": 139.575851,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "umineko_yamaneko",
@@ -367,10 +376,10 @@
    "x": null,
    "topic": "kjwatch7q-umineko_yamaneko",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": 35.705734,
-   "lng": 139.567535
+   "lng": 139.567535,
+   "notices": [],
+   "image_post": null
   },
   {
    "id": "tsubamemarkt",
@@ -379,7 +388,27 @@
    "x": null,
    "topic": "kjwatch7q-tsubamemarkt",
    "status": "ok",
+   "lat": 35.709343,
+   "lng": 139.574478,
    "notices": [
+    {
+     "at": "2026-11-28T10:17+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "…\n昨日に引き続き、本日、11/29（土）も体調不良のため、吉祥寺店舗はお休みとさせて頂きます。\n水曜日から4連休となり、ご予定されていたお客さまにはご迷惑をおかけして大変申し訳ございません。\n\n何卒よろしくお願い申し上げます。\nTsubame Märkt 店主",
+     "url": "https://www.instagram.com/p/DgRDj7kxv16/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-27T09:04+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "。。。\n\n11/26（木）、11/27（金）は店主体調不良のため、吉祥寺店舗はお休みとさせて頂きます。\n\nご予定されていたお客さまには大変申し訳ございません。\n\nまたオンラインショップの発送も滞っております。回復次第早急に発送いたします。\n\nご迷惑おかけして申し訳ありません。何卒よろしくお願い申し上げます。\n\nTsubame Märkt　店主",
+     "url": "https://www.instagram.com/p/DgOWX-4xaXm/",
+     "channel": "ig_feed"
+    },
     {
      "at": "2026-11-26T01:25+09:00",
      "kinds": [
@@ -399,9 +428,7 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null,
-   "lat": 35.709343,
-   "lng": 139.574478
+   "image_post": null
   },
   {
    "id": "kichijyouji_pukupuku",
@@ -410,10 +437,10 @@
    "x": null,
    "topic": "kjwatch7q-kichijyouji_pukupuku",
    "status": "ok",
-   "notices": [],
-   "image_post": null,
    "lat": null,
-   "lng": null
+   "lng": null,
+   "notices": [],
+   "image_post": null
   }
  ]
 }
