@@ -10,7 +10,9 @@
    "topic": "kjwatch7q-chinraitei",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.7037771,
+   "lng": 139.579152
   },
   {
    "id": "hopekenhonpo",
@@ -30,7 +32,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.7042905,
+   "lng": 139.5803292
   },
   {
    "id": "kichijoji_ryuka",
@@ -51,7 +55,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.709267,
+   "lng": 139.579575
   },
   {
    "id": "8716_momen",
@@ -71,7 +77,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.704021,
+   "lng": 139.582321
   },
   {
    "id": "ogikubochukasoba_harukiya",
@@ -81,7 +89,9 @@
    "topic": "kjwatch7q-ogikubochukasoba_harukiya",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.7057414,
+   "lng": 139.577379
   },
   {
    "id": "dokutsuya_2003",
@@ -91,7 +101,9 @@
    "topic": "kjwatch7q-dokutsuya_2003",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.701874,
+   "lng": 139.581924
   },
   {
    "id": "ra_mensawada",
@@ -101,7 +113,9 @@
    "topic": "kjwatch7q-ra_mensawada",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.702793,
+   "lng": 139.578857
   },
   {
    "id": "sd7d0d44def",
@@ -111,7 +125,9 @@
    "topic": "kjwatch7q-sd7d0d44def",
    "status": "no_ig",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.7028586,
+   "lng": 139.5795132
   },
   {
    "id": "scafe2957db",
@@ -121,7 +137,9 @@
    "topic": "kjwatch7q-scafe2957db",
    "status": "no_ig",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.701893,
+   "lng": 139.581329
   },
   {
    "id": "s26d9efd73b",
@@ -131,7 +149,9 @@
    "topic": "kjwatch7q-s26d9efd73b",
    "status": "no_ig",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.702732,
+   "lng": 139.582275
   },
   {
    "id": "momento_italian",
@@ -151,7 +171,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.701977,
+   "lng": 139.576538
   },
   {
    "id": "kabuna_kichijoji",
@@ -171,7 +193,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.705109,
+   "lng": 139.579102
   },
   {
    "id": "littlespice_kichijoji",
@@ -191,7 +215,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.705685,
+   "lng": 139.577469
   },
   {
    "id": "patisserie_salon_de_the_goseki",
@@ -201,7 +227,9 @@
    "topic": "kjwatch7q-patisserie_salon_de_the_goseki",
    "status": "unavailable",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.7017014,
+   "lng": 139.5752324
   },
   {
    "id": "bar_fort",
@@ -221,7 +249,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.7038244,
+   "lng": 139.5822872
   },
   {
    "id": "cafekichijojidori",
@@ -231,7 +261,9 @@
    "topic": "kjwatch7q-cafekichijojidori",
    "status": "unavailable",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": null,
+   "lng": null
   },
   {
    "id": "rizriant",
@@ -287,7 +319,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.709312,
+   "lng": 139.574066
   },
   {
    "id": "mojocafebluesodyssey",
@@ -310,7 +344,9 @@
    "image_post": {
     "at": "2026-12-04T17:52+09:00",
     "url": "https://www.instagram.com/p/DghUceXk-Sj/"
-   }
+   },
+   "lat": 35.705971,
+   "lng": 139.581039
   },
   {
    "id": "puputtaa_metsa",
@@ -320,7 +356,9 @@
    "topic": "kjwatch7q-puputtaa_metsa",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.706295,
+   "lng": 139.575851
   },
   {
    "id": "umineko_yamaneko",
@@ -330,7 +368,9 @@
    "topic": "kjwatch7q-umineko_yamaneko",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.705734,
+   "lng": 139.567535
   },
   {
    "id": "tsubamemarkt",
@@ -359,7 +399,9 @@
      "channel": "ig_feed"
     }
    ],
-   "image_post": null
+   "image_post": null,
+   "lat": 35.709343,
+   "lng": 139.574478
   },
   {
    "id": "kichijyouji_pukupuku",
@@ -369,7 +411,9 @@
    "topic": "kjwatch7q-kichijyouji_pukupuku",
    "status": "ok",
    "notices": [],
-   "image_post": null
+   "image_post": null,
+   "lat": null,
+   "lng": null
   }
  ]
 }

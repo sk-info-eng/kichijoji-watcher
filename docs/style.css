@@ -27,3 +27,12 @@ main{max-width:720px;margin:auto;padding:8px 16px 40px}
 code{background:#eee;padding:1px 6px;border-radius:4px}
 .note{color:var(--muted);font-size:.85rem}
 #toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:8px 16px;border-radius:8px;font-size:.9rem}
+#map{height:280px;border-radius:12px;border:1px solid var(--line);margin:6px 0 4px;z-index:1}
+.pin{width:16px;height:16px;border-radius:50%;background:#9aa0a6;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.pin.alert{background:var(--accent);width:20px;height:20px}
+.pin.fav{box-shadow:0 0 0 3px #f5b301}
+.legend{font-size:.75rem;color:var(--muted);margin:0 0 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 3px 0 8px;vertical-align:-1px}
+.card.flash{animation:flash 1.2s}
+@keyframes flash{0%{background:#fff3cd}100%{background:#fff}}
+.leaflet-popup-content{font-size:.85rem;margin:10px 12px}
