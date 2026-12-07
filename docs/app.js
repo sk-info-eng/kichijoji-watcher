@@ -1,29 +1,34 @@
 (() => {
   const FAV_KEY = "kw_favs";
-  let data = null, mode = "fav";
+  let data = null, mode = "fav", query = "", genre = "", onlyAlert = false, sortBy = "kana";
   const favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const saveFavs = () => localStorage.setItem(FAV_KEY, JSON.stringify([...favs]));
   const kindClass = { "休業": "", "時短": "short", "売り切れ": "soldout" };
   const ntfyUrl = (t) => "https://ntfy.sh/" + encodeURIComponent(t);
+  const ROWS = [["あ", "あいうえおぁぃぅぇぉゔ"], ["か", "かきくけこがぎぐげご"], ["さ", "さしすせそざじずぜぞ"], ["た", "たちつてとだぢづでどっ"],
+    ["な", "なにぬねの"], ["は", "はひふへほばびぶべぼぱぴぷぺぽ"], ["ま", "まみむめも"], ["や", "やゆよゃゅょ"], ["ら", "らりるれろ"], ["わ", "わをんゎ"]];
+
+  // ひらがな・カタカナ・全角半角・大文字小文字の違いを無視して比べる
+  const norm = (s) => String(s || "").normalize("NFKC").toLowerCase()
+    .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[\s・\-ー_/.!！]/g, "");
+  const rowOf = (s) => { const c = norm(s.yomi || s.name)[0] || ""; for (const [h, cs] of ROWS) if (cs.includes(c)) return h; return "英数"; };
 
   function toast(msg) {
     const t = $("toast"); t.textContent = msg; t.hidden = false;
     clearTimeout(toast.h); toast.h = setTimeout(() => (t.hidden = true), 2500);
   }
-
   function fmt(iso) {
     const d = new Date(iso);
     const w = "日月火水木金土"[d.getDay()];
     return `${d.getMonth() + 1}/${d.getDate()}(${w}) ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
   }
-
-  function isRecent(n) { return (Date.now() - new Date(n.at)) / 864e5 <= 3; }
+  const isRecent = (n) => (Date.now() - new Date(n.at)) / 864e5 <= 3;
+  const hasAlert = (s) => s.notices.length && isRecent(s.notices[0]);
 
   function card(s) {
     const fav = favs.has(s.id);
-    const recent = s.notices.length && isRecent(s.notices[0]);
     let body = "";
     if (s.notices.length) {
       body = s.notices.slice(0, fav ? 3 : 1).map((n) => `
@@ -40,78 +45,188 @@
     } else {
       body = `<p class="muted">まだ取得できていません。</p>`;
     }
-    if (s.image_post) {
-      body += `<p class="muted">📷 最近、画像だけの投稿がありました（告知かもしれません）。<a href="${esc(s.image_post.url)}" target="_blank" rel="noopener">見る ↗</a></p>`;
-    }
+    if (s.image_post) body += `<p class="muted">📷 最近、画像だけの投稿がありました（告知かもしれません）。<a href="${esc(s.image_post.url)}" target="_blank" rel="noopener">見る ↗</a></p>`;
     const links = [];
+    if (s.lat != null) links.push(`<button class="maplink" data-map="${esc(s.id)}">📍 地図で見る</button>`);
     if (s.ig) links.push(`<a href="https://www.instagram.com/${esc(s.ig)}/" target="_blank" rel="noopener">Instagram</a>`);
     if (s.x) links.push(`<a href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener">X</a>`);
+    if (s.lat != null) links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" target="_blank" rel="noopener">道順 ↗</a>`);
     if (fav && s.topic) links.push(`<button data-topic="${esc(s.topic)}">🔔 通知を受け取る</button>`);
-    return `<div class="card ${recent ? "alert" : ""}" id="card-${esc(s.id)}">
-      <div class="row"><span class="name">${esc(s.name)}</span>
+    return `<div class="card ${hasAlert(s) ? "alert" : ""}" id="card-${esc(s.id)}">
+      <div class="row"><span class="name">${esc(s.name)}${s.genre ? `<span class="genre">${esc(s.genre)}</span>` : ""}</span>
         <button class="star ${fav ? "on" : ""}" data-fav="${esc(s.id)}" aria-label="お気に入り">${fav ? "★" : "☆"}</button></div>
       ${body}
       <div class="actions">${links.join("")}</div></div>`;
   }
 
-  let map = null, layer = null;
+  // ---------- 地図 ----------
+  let map = null, cluster = null;
+  const markers = {};
+  function initMap() {
+    map = L.map($("map"), { scrollWheelZoom: false, tap: true }).setView([35.7035, 139.5795], 16);
+    const pale = L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
+      maxZoom: 19, maxNativeZoom: 18, attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">地理院タイル</a>' });
+    const osm = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
+    pale.addTo(map);
+    // 地図の種類きりかえ（画像を使わないボタン）
+    const sw = L.control({ position: "topright" });
+    sw.onAdd = () => {
+      const d = L.DomUtil.create("div", "leaflet-bar leaflet-control tile-switch");
+      d.innerHTML = '<a href="#" role="button">くわしい地図</a>';
+      L.DomEvent.on(d, "click", (e) => { L.DomEvent.preventDefault(e); L.DomEvent.stopPropagation(e);
+        const toOsm = map.hasLayer(pale); map.removeLayer(toOsm ? pale : osm); (toOsm ? osm : pale).addTo(map);
+        d.firstChild.textContent = toOsm ? "シンプル地図" : "くわしい地図"; });
+      return d;
+    };
+    sw.addTo(map);
+    map.on("focus click", () => map.scrollWheelZoom.enable());
+    map.on("blur", () => map.scrollWheelZoom.disable());
+    // 現在地ボタン
+    const loc = L.control({ position: "topleft" });
+    loc.onAdd = () => {
+      const d = L.DomUtil.create("div", "leaflet-bar leaflet-control leaflet-control-locate");
+      d.innerHTML = '<a href="#" title="現在地" role="button">◎</a>';
+      L.DomEvent.on(d, "click", (e) => { L.DomEvent.preventDefault(e); L.DomEvent.stopPropagation(e); map.locate({ setView: true, maxZoom: 17 }); });
+      return d;
+    };
+    loc.addTo(map);
+    let me = null;
+    map.on("locationfound", (e) => { if (me) me.remove(); me = L.marker(e.latlng, { icon: L.divIcon({ className: "", html: '<div class="me"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }), interactive: false }).addTo(map); });
+    map.on("locationerror", () => toast("現在地を取得できませんでした"));
+    const lg = L.control({ position: "bottomleft" });
+    lg.onAdd = () => { const d = L.DomUtil.create("div", "legend leaflet-bar"); d.style.background = "#fff"; d.style.padding = "2px 8px";
+      d.innerHTML = '<i style="background:#d9534f"></i>3日以内にお知らせ<i style="background:#9aa0a6"></i>なし<i style="background:#fff;box-shadow:0 0 0 2px #f5b301"></i>お気に入り'; return d; };
+    lg.addTo(map);
+    cluster = L.markerClusterGroup ? L.markerClusterGroup({ disableClusteringAtZoom: 18, maxClusterRadius: 40, showCoverageOnHover: false, spiderfyOnMaxZoom: true }) : L.layerGroup();
+    cluster.addTo(map);
+  }
+  function popupHtml(s) {
+    const n = s.notices[0];
+    return `<b>${esc(s.name)}</b>${s.genre ? ` <span class="muted">${esc(s.genre)}</span>` : ""}<br>` + (n
+      ? `${n.kinds.map((k) => `<span class="badge ${kindClass[k] || ""}">${esc(k)}</span>`).join("")}<span class="muted">${fmt(n.at)}</span><br>${esc(n.text.slice(0, 60))}…`
+      : `<span class="muted">最近のお知らせなし</span>`) +
+      `<br><a href="#card-${esc(s.id)}" data-jump="${esc(s.id)}">詳しく見る ↓</a>　<a href="#" data-fav="${esc(s.id)}">${favs.has(s.id) ? "★ お気に入り済み" : "☆ お気に入りに追加"}</a>`;
+  }
+  let lastKey = "";
   function renderMap(shops) {
-    const el = $("map");
-    el.hidden = mode === "help";
+    $("map-wrap").hidden = mode === "help";
     if (mode === "help" || !window.L) return;
-    if (!map) {
-      map = L.map(el, { scrollWheelZoom: false }).setView([35.7035, 139.5795], 16);
-      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-      }).addTo(map);
-      const lg = L.control({ position: "bottomleft" });
-      lg.onAdd = () => { const d = L.DomUtil.create("div", "legend leaflet-bar"); d.style.background = "#fff"; d.style.padding = "2px 8px";
-        d.innerHTML = '<i style="background:#d9534f"></i>3日以内にお知らせ<i style="background:#9aa0a6"></i>なし<i style="background:#fff;box-shadow:0 0 0 2px #f5b301"></i>お気に入り'; return d; };
-      lg.addTo(map);
-    }
-    if (layer) layer.remove();
-    layer = L.layerGroup().addTo(map);
+    if (!map) initMap();
+    cluster.clearLayers();
     const pts = [];
     for (const s of shops) {
       if (s.lat == null || s.lng == null) continue;
-      const recent = s.notices.length && isRecent(s.notices[0]);
+      const recent = hasAlert(s);
       const cls = "pin" + (recent ? " alert" : "") + (favs.has(s.id) ? " fav" : "");
       const icon = L.divIcon({ className: "", html: `<div class="${cls}"></div>`, iconSize: [20, 20], iconAnchor: [10, 10] });
-      const n = s.notices[0];
-      const html = `<b>${esc(s.name)}</b><br>` + (n
-        ? `${n.kinds.map((k) => `<span class="badge ${kindClass[k] || ""}">${esc(k)}</span>`).join("")}<span class="muted">${fmt(n.at)}</span><br>${esc(n.text.slice(0, 60))}…`
-        : `<span class="muted">最近のお知らせなし</span>`) + `<br><a href="#card-${esc(s.id)}" data-jump="${esc(s.id)}">詳しく見る ↓</a>`;
-      L.marker([s.lat, s.lng], { icon, zIndexOffset: recent ? 1000 : 0 }).bindPopup(html).addTo(layer);
+      const m = L.marker([s.lat, s.lng], { icon, zIndexOffset: recent ? 1000 : 0, title: s.name })
+        .bindPopup(() => popupHtml(s)).bindTooltip(s.name, { direction: "top", offset: [0, -8], className: "pin-label" });
+      markers[s.id] = m;
+      cluster.addLayer(m);
       pts.push([s.lat, s.lng]);
     }
-    if (pts.length) map.fitBounds(pts, { padding: [24, 24], maxZoom: 17 });
+    // 絞り込みが変わったときだけ表示範囲を合わせる（お気に入り切替で地図が動かないように）
+    const key = mode + "|" + query + "|" + genre + "|" + onlyAlert;
+    if (pts.length && key !== lastKey) map.fitBounds(pts, { padding: [24, 24], maxZoom: 17 });
+    lastKey = key;
     setTimeout(() => map.invalidateSize(), 0);
   }
+  function showOnMap(id) {
+    const m = markers[id];
+    if (!m) return;
+    const top = $("map-wrap").getBoundingClientRect().top + scrollY - $("tools").offsetHeight - document.querySelector("nav").offsetHeight - 6;
+    window.scrollTo({ top, behavior: "smooth" });
+    if (cluster.zoomToShowLayer) cluster.zoomToShowLayer(m, () => m.openPopup());
+    else { map.setView(m.getLatLng(), 18); m.openPopup(); }
+  }
 
-  function render() {
-    $("list").hidden = mode === "help"; $("help").hidden = mode !== "help";
-    for (const [id, m] of [["tab-fav", "fav"], ["tab-all", "all"], ["tab-help", "help"]]) $(id).classList.toggle("active", mode === m);
-    if (!data || mode === "help") { $("map").hidden = true; return; }
+  // ---------- 絞り込みと一覧 ----------
+  function filtered() {
     let shops = data.shops.slice();
-    // 最近お知らせがあるお店を上に
-    shops.sort((a, b) => (b.notices[0]?.at || "").localeCompare(a.notices[0]?.at || ""));
     if (mode === "fav") shops = shops.filter((s) => favs.has(s.id));
+    if (query) { const q = norm(query); shops = shops.filter((s) => norm(s.name).includes(q) || norm(s.yomi).includes(q) || norm(s.genre).includes(q) || norm(s.ig).includes(q)); }
+    if (genre) shops = shops.filter((s) => s.genre === genre);
+    if (onlyAlert) shops = shops.filter(hasAlert);
+    if (sortBy === "kana") shops.sort((a, b) => norm(a.yomi || a.name).localeCompare(norm(b.yomi || b.name), "ja"));
+    else shops.sort((a, b) => (b.notices[0]?.at || "").localeCompare(a.notices[0]?.at || ""));
+    return shops;
+  }
+  function renderChips() {
+    const genres = [...new Set(data.shops.map((s) => s.genre).filter(Boolean))];
+    const nAlert = data.shops.filter(hasAlert).length;
+    $("chips").innerHTML =
+      `<button class="chip ${sortBy === "kana" ? "on" : ""}" data-sort="kana">あいうえお順</button>` +
+      `<button class="chip ${sortBy === "new" ? "on" : ""}" data-sort="new">お知らせが新しい順</button>` +
+      `<button class="chip ${onlyAlert ? "on" : ""}" data-alert="1">⚠ 3日以内にお知らせ (${nAlert})</button>` +
+      `<button class="chip ${genre ? "" : "on"}" data-genre="">ジャンル: すべて</button>` +
+      genres.map((g) => `<button class="chip ${genre === g ? "on" : ""}" data-genre="${esc(g)}">${esc(g)}</button>`).join("");
+  }
+  function renderList(shops) {
+    if (!shops.length) {
+      $("list").innerHTML = mode === "fav" && !favs.size
+        ? `<div class="empty">まだお気に入りがありません。<br>「あいうえお順」で ☆ を押して追加してください。</div>`
+        : `<div class="empty">条件に合うお店が見つかりません。</div>`;
+      $("kana").innerHTML = "";
+      return;
+    }
+    if (sortBy !== "kana") { $("kana").innerHTML = ""; $("list").innerHTML = shops.map(card).join(""); return; }
+    const groups = new Map();
+    for (const s of shops) { const r = rowOf(s); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(s); }
+    const order = [...ROWS.map((r) => r[0]), "英数"];
+    $("kana").innerHTML = order.map((h) => groups.has(h) ? `<a href="#row-${h}" data-row="${h}">${h}</a>` : `<span>${h}</span>`).join("");
+    $("list").innerHTML = order.filter((h) => groups.has(h)).map((h) =>
+      `<h3 class="rowhead" id="row-${h}">${h}<span class="muted">${groups.get(h).length}店</span></h3>` + groups.get(h).map(card).join("")).join("");
+  }
+  function render() {
+    $("list").hidden = mode === "help"; $("help").hidden = mode !== "help"; $("tools").hidden = mode === "help";
+    for (const [id, m] of [["tab-fav", "fav"], ["tab-all", "all"], ["tab-help", "help"]]) $(id).classList.toggle("active", mode === m);
+    if (!data || mode === "help") { $("map-wrap").hidden = true; return; }
+    renderChips();
+    const shops = filtered();
+    $("count").textContent = `${shops.length}店を表示中` + (mode === "fav" ? "（お気に入り）" : `／全${data.shops.length}店`);
     renderMap(shops);
-    $("list").innerHTML = shops.length ? shops.map(card).join("")
-      : `<div class="empty">まだお気に入りがありません。<br>「すべてのお店」で ☆ を押して追加してください。</div>`;
+    renderList(shops);
   }
 
   document.addEventListener("click", async (e) => {
     const f = e.target.closest("[data-fav]");
-    if (f) { const id = f.dataset.fav; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); render(); toast(favs.has(id) ? "お気に入りに追加しました" : "お気に入りから外しました"); return; }
+    if (f) { e.preventDefault(); const id = f.dataset.fav; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); if (map) map.closePopup(); render(); toast(favs.has(id) ? "お気に入りに追加しました" : "お気に入りから外しました"); return; }
     const jmp = e.target.closest("[data-jump]");
     if (jmp) { e.preventDefault(); const c = $("card-" + jmp.dataset.jump); if (c) { c.scrollIntoView({ behavior: "smooth", block: "center" }); c.classList.remove("flash"); void c.offsetWidth; c.classList.add("flash"); } return; }
+    const mp = e.target.closest("[data-map]");
+    if (mp) { showOnMap(mp.dataset.map); return; }
+    const row = e.target.closest("[data-row]");
+    if (row) { e.preventDefault(); const h = $("row-" + row.dataset.row); if (h) window.scrollTo({ top: h.getBoundingClientRect().top + scrollY - $("tools").offsetHeight - document.querySelector("nav").offsetHeight - 6, behavior: "smooth" }); return; }
+    const g = e.target.closest("[data-genre]");
+    if (g) { genre = g.dataset.genre; render(); return; }
+    const so = e.target.closest("[data-sort]");
+    if (so) { sortBy = so.dataset.sort; render(); return; }
+    if (e.target.closest("[data-alert]")) { onlyAlert = !onlyAlert; render(); return; }
     const t = e.target.closest("[data-topic]");
     if (t) {
       try { await navigator.clipboard.writeText(t.dataset.topic); toast("通知チャンネル名をコピーしました。ntfyアプリで「＋」→貼り付け"); }
       catch { prompt("ntfyアプリで「＋」を押して、このチャンネル名を入れてください", t.dataset.topic); }
     }
   });
+  let qTimer = null;
+  $("q").addEventListener("input", () => {
+    $("q-clear").hidden = !$("q").value;
+    clearTimeout(qTimer);
+    qTimer = setTimeout(() => {
+      query = $("q").value.trim();
+      if (query && mode === "fav" && !filtered().length) mode = "all"; // お気に入りに無ければ全店から探す
+      render();
+    }, 150);
+  });
+  $("q").addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    $("q").blur();
+    const r = filtered();
+    if (r.length === 1) showOnMap(r[0].id);
+  });
+  $("q-clear").onclick = () => { $("q").value = ""; query = ""; $("q-clear").hidden = true; render(); };
+  $("map-big").onclick = () => { const w = $("map-wrap"); w.classList.toggle("big"); $("map-big").textContent = w.classList.contains("big") ? "⤡ 小さく" : "⤢ 大きく"; setTimeout(() => map && map.invalidateSize(), 50); };
   $("tab-fav").onclick = () => { mode = "fav"; render(); };
   $("tab-all").onclick = () => { mode = "all"; render(); };
   $("tab-help").onclick = () => { mode = "help"; render(); };
