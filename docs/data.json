@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:31+09:00",
+ "updated": "2026-12-07T23:36+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -440,6 +440,893 @@
    "lat": null,
    "lng": null,
    "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "anjir_nine",
+   "name": "九 -anjir-",
+   "ig": "anjir_nine",
+   "x": null,
+   "topic": "kjwatch7q-anjir_nine",
+   "status": "ok",
+   "lat": 35.701252,
+   "lng": 139.583237,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "tamayakichijoji",
+   "name": "たまや",
+   "ig": "tamayakichijoji",
+   "x": null,
+   "topic": "kjwatch7q-tamayakichijoji",
+   "status": "ok",
+   "lat": 35.703712,
+   "lng": 139.583771,
+   "notices": [
+    {
+     "at": "2026-11-27T12:01+09:00",
+     "kinds": [
+      "時短"
+     ],
+     "text": "年末年始営業のお知らせ📢\n\n年内は31日まで、年明け1日から営業しております！\n\n1月18日〜1月22日まではお休みとなります。\n\nお正月の間は11:30〜21:00と時短営業となりますが、皆様のご来店を心よりお待ちしております。",
+     "url": "https://www.instagram.com/p/DgOpjWkSoDZ/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "kichijojiboil",
+   "name": "ぼいる",
+   "ig": "kichijojiboil",
+   "x": null,
+   "topic": "kjwatch7q-kichijojiboil",
+   "status": "ok",
+   "lat": 35.704403,
+   "lng": 139.582169,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "mizuironohana",
+   "name": "カフェ みずいろの花",
+   "ig": "mizuironohana",
+   "x": null,
+   "topic": "kjwatch7q-mizuironohana",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "cafe_ksynn",
+   "name": "Cafe Ksyn'n",
+   "ig": "cafe_ksynn",
+   "x": null,
+   "topic": "kjwatch7q-cafe_ksynn",
+   "status": "ok",
+   "lat": 35.703468,
+   "lng": 139.582108,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "overcoffee_jp",
+   "name": "OVER COFFEE HUB",
+   "ig": "overcoffee.jp",
+   "x": null,
+   "topic": "kjwatch7q-overcoffee_jp",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "cafe_lumiere_kichijyoji",
+   "name": "cafe Lumiere",
+   "ig": "cafe_lumiere_kichijyoji",
+   "x": null,
+   "topic": "kjwatch7q-cafe_lumiere_kichijyoji",
+   "status": "ok",
+   "lat": 35.70143,
+   "lng": 139.580705,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "more_cafe_bar",
+   "name": "More Cafe & Bar",
+   "ig": "more_cafe_bar",
+   "x": null,
+   "topic": "kjwatch7q-more_cafe_bar",
+   "status": "ok",
+   "lat": 35.703941,
+   "lng": 139.579391,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "okashinoie7",
+   "name": "おかしのいえとパン屋のぱんさん",
+   "ig": "okashinoie7",
+   "x": null,
+   "topic": "kjwatch7q-okashinoie7",
+   "status": "ok",
+   "lat": 35.699825,
+   "lng": 139.592148,
+   "notices": [
+    {
+     "at": "2026-11-30T17:40+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "12月営業日のお知らせ✨🎄✨\n\n今年の12月24日\nクリスマスイブが木曜日で\n通常なら定休日なのですが\n\n特別営業いたします♡\n\nいつもは出ないお菓子をいろいろ、\nそしてクリスマスケーキのお渡しもいたします！\n\n今年のクリスマスケーキも\n予約可能な台数が限られてきました！\n\nもしご希望の方はお早めに♡\n\nご予約はプロフィール欄、\nもしくはクリスマスケーキの投稿にある\nURLからお願いいたします！\n\nそして年内最終営業日は12/28(月)",
+     "url": "https://www.instagram.com/p/DgWo2FRoUeG/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "linde1997",
+   "name": "リンデ（ドイツパン）",
+   "ig": "linde1997",
+   "x": null,
+   "topic": "kjwatch7q-linde1997",
+   "status": "ok",
+   "lat": 35.705543,
+   "lng": 139.580682,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "bieibakery_adv",
+   "name": "ベーカリー&カフェ 美瑛",
+   "ig": "bieibakery.adv",
+   "x": null,
+   "topic": "kjwatch7q-bieibakery_adv",
+   "status": "ok",
+   "lat": 35.704521,
+   "lng": 139.57782,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kichijoji_lapan",
+   "name": "ラパン",
+   "ig": "kichijoji_lapan",
+   "x": null,
+   "topic": "kjwatch7q-kichijoji_lapan",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kissho_kichijoji",
+   "name": "吉祥（すき焼き）",
+   "ig": "kissho_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-kissho_kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "chickenlegkichi",
+   "name": "チキンレッグ",
+   "ig": "chickenlegkichi",
+   "x": null,
+   "topic": "kjwatch7q-chickenlegkichi",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "029kichijoji",
+   "name": "029吉祥寺食堂",
+   "ig": "029kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-029kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "curry_mamezo",
+   "name": "まめ蔵（カレー）",
+   "ig": "curry_mamezo",
+   "x": null,
+   "topic": "kjwatch7q-curry_mamezo",
+   "status": "ok",
+   "lat": 35.704189,
+   "lng": 139.575775,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "sushi_toiro",
+   "name": "鮨 といろ",
+   "ig": "sushi_toiro",
+   "x": null,
+   "topic": "kjwatch7q-sushi_toiro",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "minifilm__shop",
+   "name": "Minifilm 吉祥寺店",
+   "ig": "minifilm__shop",
+   "x": null,
+   "topic": "kjwatch7q-minifilm__shop",
+   "status": "ok",
+   "lat": 35.704521,
+   "lng": 139.57782,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "taiyakisora",
+   "name": "たいやきそら",
+   "ig": "taiyakisora",
+   "x": null,
+   "topic": "kjwatch7q-taiyakisora",
+   "status": "ok",
+   "lat": 35.704868,
+   "lng": 139.571289,
+   "notices": [
+    {
+     "at": "2026-12-06T09:22+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "本日12月6日たいやき営業です🐟💨💨\nテイクアウト11時〜17時迄\n店内喫茶12時〜16時迄\nInstagramのDMから予約も承っております！\nお電話での予約は16時まで受け付けております。\nTEL 080-2265-1704\n受け取りは16時迄でお願い致します🤲 \n\nメニュー\nたいやき(粒あん)\n焼き芋入りたいやき🍠\n焼き芋(単体)🍠\n自家製あんこ🫘朝作りたて！\nみたらし団子\nしょうゆ団子\n営業時間\n11時〜17時迄(売り切れ次第終",
+     "url": "https://www.instagram.com/p/DgljmRdk8G3/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-12-05T09:46+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "本日12月5日たいやき営業です🐟💨💨\nテイクアウト11時〜17時迄\n店内喫茶12時〜16時迄\nInstagramのDMから予約も承っております！\nお電話での予約は16時まで受け付けております。\nTEL 080-2265-1704\n受け取りは16時迄でお願い致します🤲 \n\nメニュー\nたいやき(粒あん)\n焼き芋入りたいやき🍠\n焼き芋(単体)🍠\n自家製あんこ🫘\nみたらし団子\nしょうゆ団子\n営業時間\n11時〜17時迄(売り切れ次第終了)",
+     "url": "https://www.instagram.com/p/DgjBobZkzzi/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-12-04T06:16+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "お知らせ。\n\n本日店主体調不良の為、臨時休業致します。\nご来店予定だった皆様申し訳ございません。\n\nよろしくお願い致します。",
+     "url": "https://www.instagram.com/p/DggEqAqT76Q/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-12-03T09:32+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "本日12月3日たいやき営業です🐟💨💨\nテイクアウト11時〜17時迄\n店内喫茶12時〜16時迄\nInstagramのDMから予約も承っております！\nお電話での予約は16時まで受け付けております。\nTEL 080-2265-1704\n受け取りは16時迄でお願い致します🤲 \n\nメニュー\nたいやき(粒あん)\n焼き芋入りたいやき🍠\n焼き芋(単体)🍠\n自家製あんこ🫘朝作りたて！\nみたらし団子\n黒胡麻団子\nしょうゆ団子\n営業時間\n11時〜17時迄(売",
+     "url": "https://www.instagram.com/p/Dgd2a0lE3B-/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-12-02T09:22+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "本日12月2日たいやき営業です🐟💨💨\nテイクアウト11時〜17時迄\n店内喫茶12時〜16時迄\nInstagramのDMから予約も承っております！\nお電話での予約は16時まで受け付けております。\nTEL 080-2265-1704\n受け取りは16時迄でお願い致します🤲 \n\nメニュー\nたいやき(粒あん)\n焼き芋入りたいやき🍠\n焼き芋(単体)🍠\n自家製あんこ🫘\nみたらし団子\n黒胡麻団子\nしょうゆ団子\n営業時間\n11時〜17時迄(売り切れ次第終",
+     "url": "https://www.instagram.com/p/DgbQZ54k_zM/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "koikoi_kichijyoji",
+   "name": "恋鯉（広島お好み焼き）",
+   "ig": "koikoi_kichijyoji",
+   "x": null,
+   "topic": "kjwatch7q-koikoi_kichijyoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "bistro_ryo_kichijoji",
+   "name": "立飲 ビストロ Ryo",
+   "ig": "bistro_ryo_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-bistro_ryo_kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kissa_ooneko",
+   "name": "喫茶おおねこ",
+   "ig": "kissa_ooneko",
+   "x": null,
+   "topic": "kjwatch7q-kissa_ooneko",
+   "status": "ok",
+   "lat": 35.712692,
+   "lng": 139.582047,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kissa_chilltoco",
+   "name": "ちるとこ（バーガー喫茶）",
+   "ig": "kissa_chilltoco",
+   "x": null,
+   "topic": "kjwatch7q-kissa_chilltoco",
+   "status": "ok",
+   "lat": 35.704727,
+   "lng": 139.575043,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kuusoogaicafe",
+   "name": "空想街カフェ 空飛ぶ魚",
+   "ig": "kuusoogaicafe",
+   "x": null,
+   "topic": "kjwatch7q-kuusoogaicafe",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [
+    {
+     "at": "2026-12-06T20:08+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "🥕キャロットケーキの冬休み🥕\n\n週末限定販売のキャロットケーキ。\n年末年始に少しの間お休みをいただきます。\n\n今年最後のお届けは12月19日(土)、20日(日)。\n年始の販売は、1月の第2週より再開いたします！\n\nどうぞお早めにご賞味くださいませ✨\n\n˗ˏˋ 『空想街雑貨店』吉祥寺本店 ˎˊ˗\n11:00～19:00\n東京都武蔵野市吉祥寺本町2丁目34-10\n\n˗ˏˋ 『空想街雑貨店』横浜赤レンガ倉庫店 ˎˊ˗\n11:00〜20:00（",
+     "url": "https://www.instagram.com/p/DgmtkxsP_LK/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "kuusoogai",
+   "name": "空想街雑貨店",
+   "ig": "kuusoogai",
+   "x": null,
+   "topic": "kjwatch7q-kuusoogai",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "io_kichijoji",
+   "name": "和食居酒屋 魚-io-",
+   "ig": "io_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-io_kichijoji",
+   "status": "ok",
+   "lat": 35.702084,
+   "lng": 139.576276,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kichijoji__maru",
+   "name": "Maru（和食・日本酒）",
+   "ig": "kichijoji__maru",
+   "x": null,
+   "topic": "kjwatch7q-kichijoji__maru",
+   "status": "ok",
+   "lat": 35.705166,
+   "lng": 139.581132,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "mi_no_ta_ke",
+   "name": "身の丈",
+   "ig": "mi_no_ta_ke",
+   "x": null,
+   "topic": "kjwatch7q-mi_no_ta_ke",
+   "status": "ok",
+   "lat": 35.703793,
+   "lng": 139.578842,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "boogie_used_clothing",
+   "name": "古着屋 Boogie",
+   "ig": "boogie_used_clothing",
+   "x": null,
+   "topic": "kjwatch7q-boogie_used_clothing",
+   "status": "ok",
+   "lat": 35.705017,
+   "lng": 139.581863,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "hamasho_kichijoji",
+   "name": "おさかな居酒屋 浜尚",
+   "ig": "hamasho.kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-hamasho_kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kichijoji_potohar",
+   "name": "パトワール（インド料理）",
+   "ig": "kichijoji_potohar",
+   "x": null,
+   "topic": "kjwatch7q-kichijoji_potohar",
+   "status": "ok",
+   "lat": 35.704354,
+   "lng": 139.57986,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "montana_curry2019",
+   "name": "カリーつけ麺 モンタナ",
+   "ig": "montana.curry2019",
+   "x": null,
+   "topic": "kjwatch7q-montana_curry2019",
+   "status": "ok",
+   "lat": 35.703847,
+   "lng": 139.576648,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "hattif_zakkayasan",
+   "name": "HATTIFNATTの雑貨屋さん",
+   "ig": "hattif_zakkayasan",
+   "x": null,
+   "topic": "kjwatch7q-hattif_zakkayasan",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "iuie_tokyo",
+   "name": "IUIE TOKYO",
+   "ig": "iuie.tokyo",
+   "x": null,
+   "topic": "kjwatch7q-iuie_tokyo",
+   "status": "ok",
+   "lat": 35.703941,
+   "lng": 139.575668,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "sippo_4",
+   "name": "四歩",
+   "ig": "sippo_4",
+   "x": null,
+   "topic": "kjwatch7q-sippo_4",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [
+    {
+     "at": "2026-12-01T12:50+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "沢山のご注文ありがとうございました！\nオンライン予約分の福袋は完売いたしました。\nご注文いただいた方は2027年1月5日より順次発送いたしますので、楽しみにお待ちください。\n\n［店頭販売］\n下記店舗にて年始営業開始日より販売予定です。\nご予約は行っておりません。\n店舗販売の福袋もどうぞお楽しみに。\n\n■吉祥寺本店 年始営業1月4日（月）11:00-販売開始予定 ■三鷹店 年始営業1月4日（月）11:00-販売開始予定 ■松本店 年始営業",
+     "url": "https://www.instagram.com/p/DgZDBnQidHG/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-12-01T12:00+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "【オンライン福袋販売スタート】\n只今、正午12時からオンラインショプでの福袋の予約販売がスタートしました！\n※12/1追記 2027福袋オンライン予約分はご好評につき売り切れました。\n普段自分で選ぶお買い物とはまた違う、ワクワク感を新年に是非お楽しみいただければと思います。\n————————————————\n［販売価格］\n◆販売価格　9,000円(税別)\n\n生活雑貨、食器、婦人服などなど ほっこり楽しいものをぎぎゅっと詰め込んだとっても",
+     "url": "https://www.instagram.com/p/DgYwyfkiCaD/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-28T17:00+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "【ぺぺぺ日めくりカレンダー展 開催！】\n毎年、四歩のスタッフもお客様にもファンの多い\n「ぺぺぺ日めくりカレンダー」ついつい毎日めくりたくなる、\nその独特の魅力に惹かれる人が年々増え続けています。\n今年はなんと、作者の渡邉知樹さんと一緒に、\nぺぺぺ日めくりカレンダーにまつわる展示とイベントを\n四歩で開催させていただけることになりました！\n \n題して「ぺぺぺ日めくりカレンダー展」！\n \nぺぺぺ日めくりカレンダーが大好きな方も、まだ知らない方",
+     "url": "https://www.instagram.com/p/DgPLUiAiMZa/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-16T16:26+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "【2027年　福袋販売のお知らせ】\n\n今年一年、皆様にお世話になりましたの気持ちを込めまして。\n毎年ご好評いただいております、四歩福袋2027の販売が決定いたしました。\n\n●販売価格\n9,000円（税別）\n※オンラインは送料別\n\n生活雑貨、食器、婦人服などなど\nほっこり楽しいものをぎゅぎゅっと詰め込んだ\nとってもお得な福袋です。\n\n今回もオンラインショップ事前予約販売と\n路面店3店舗での店頭販売を実施いたします。\n\n［オンラインショップ",
+     "url": "https://www.instagram.com/p/Dfy0F__i_FC/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "toracie",
+   "name": "うつわと雑貨 トラシー",
+   "ig": "toracie",
+   "x": null,
+   "topic": "kjwatch7q-toracie",
+   "status": "ok",
+   "lat": 35.704449,
+   "lng": 139.57486,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "tumikusa_kichijoji",
+   "name": "器と道具つみ草",
+   "ig": "tumikusa_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-tumikusa_kichijoji",
+   "status": "ok",
+   "lat": 35.700699,
+   "lng": 139.584549,
+   "notices": [
+    {
+     "at": "2026-12-03T15:57+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "売り切れてました\n男もち女もち、再入荷しました〜\n沢山あるうちにどうぞ",
+     "url": "https://www.instagram.com/p/DgeiLRwyV7A/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "andohcoffee",
+   "name": "andoh coffee",
+   "ig": "andohcoffee",
+   "x": null,
+   "topic": "kjwatch7q-andohcoffee",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [
+    {
+     "at": "2026-12-05T19:27+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "Guest Bakery from BRØD brod.jp \n\n予想を超えて、たくさんの方にお越しいただき、売り切れてしまいました！ありがとうございました！\n\n明日〜明後日ご来店を予定されていた方におかれましては大変申し訳ございません。\n\nまた機会を設けさせていただければと思います。",
+     "url": "https://www.instagram.com/p/DgkECGnzPja/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "amenokinacoffee",
+   "name": "雨の木なコーヒー",
+   "ig": "amenokinacoffee",
+   "x": null,
+   "topic": "kjwatch7q-amenokinacoffee",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "wel_kichijoji",
+   "name": "W\"EL（カラオケバー）",
+   "ig": "wel_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-wel_kichijoji",
+   "status": "ok",
+   "lat": 35.702732,
+   "lng": 139.582275,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "dartsbar_ubi",
+   "name": "Bar ubi",
+   "ig": "dartsbar_ubi",
+   "x": null,
+   "topic": "kjwatch7q-dartsbar_ubi",
+   "status": "ok",
+   "lat": 35.702198,
+   "lng": 139.57663,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "barwithfoodkichijoji",
+   "name": "bar with",
+   "ig": "barwithfoodkichijoji",
+   "x": null,
+   "topic": "kjwatch7q-barwithfoodkichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "tacorice917",
+   "name": "ハモニカ・クイナ",
+   "ig": "tacorice917",
+   "x": null,
+   "topic": "kjwatch7q-tacorice917",
+   "status": "ok",
+   "lat": 35.703987,
+   "lng": 139.579132,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "banhmi_sandwich_kichijoji",
+   "name": "バインミー☆サンドイッチ",
+   "ig": "banhmi_sandwich_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-banhmi_sandwich_kichijoji",
+   "status": "ok",
+   "lat": 35.703918,
+   "lng": 139.578979,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kichijoji_coconut",
+   "name": "ココナッツ（タイ料理）",
+   "ig": "kichijoji_coconut",
+   "x": null,
+   "topic": "kjwatch7q-kichijoji_coconut",
+   "status": "ok",
+   "lat": 35.70395,
+   "lng": 139.579,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "mogame_shokudou_kichijoji",
+   "name": "もがめ食堂",
+   "ig": "mogame_shokudou_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-mogame_shokudou_kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "tempura_murayama",
+   "name": "天ぷら むらやま",
+   "ig": "tempura.murayama",
+   "x": null,
+   "topic": "kjwatch7q-tempura_murayama",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "biodynamie_official",
+   "name": "ビオディナミ",
+   "ig": "biodynamie_official",
+   "x": null,
+   "topic": "kjwatch7q-biodynamie_official",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "thepassionkichijoji",
+   "name": "オステリアバール ザ パッション",
+   "ig": "thepassionkichijoji",
+   "x": null,
+   "topic": "kjwatch7q-thepassionkichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "mama_s_diner",
+   "name": "ママズダイナー（弁当）",
+   "ig": "mama.s_diner",
+   "x": null,
+   "topic": "kjwatch7q-mama_s_diner",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "omoutsubo_kichijoji",
+   "name": "オモウツボ",
+   "ig": "omoutsubo_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-omoutsubo_kichijoji",
+   "status": "ok",
+   "lat": 35.702671,
+   "lng": 139.577881,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "qoop_kichijoji",
+   "name": "古着屋 QOOP",
+   "ig": "qoop_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-qoop_kichijoji",
+   "status": "ok",
+   "lat": 35.701183,
+   "lng": 139.58345,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "florida_sekaishiten",
+   "name": "古着屋 フロリダ世界支店",
+   "ig": "florida_sekaishiten",
+   "x": null,
+   "topic": "kjwatch7q-florida_sekaishiten",
+   "status": "ok",
+   "lat": 35.705364,
+   "lng": 139.577423,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "littlebrothers_kichijoji",
+   "name": "古着屋 Little Brothers",
+   "ig": "littlebrothers_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-littlebrothers_kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "rill___vintage",
+   "name": "古着屋 Rill",
+   "ig": "rill___vintage",
+   "x": null,
+   "topic": "kjwatch7q-rill___vintage",
+   "status": "ok",
+   "lat": 35.705479,
+   "lng": 139.572266,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "khalkhebi_kichijoji",
+   "name": "古着屋 ハルヘビ",
+   "ig": "khalkhebi_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-khalkhebi_kichijoji",
+   "status": "ok",
+   "lat": 35.701496,
+   "lng": 139.578659,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "snooze_kichijoji",
+   "name": "古着屋 SNOOZE",
+   "ig": "snooze_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-snooze_kichijoji",
+   "status": "ok",
+   "lat": 35.705219,
+   "lng": 139.573212,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "sinensis_kichijohji",
+   "name": "sinensis（中華）",
+   "ig": "sinensis.kichijohji",
+   "x": null,
+   "topic": "kjwatch7q-sinensis_kichijohji",
+   "status": "ok",
+   "lat": 35.705875,
+   "lng": 139.577744,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "yakitoriyatera",
+   "name": "焼き鳥屋てら",
+   "ig": "yakitoriyatera",
+   "x": null,
+   "topic": "kjwatch7q-yakitoriyatera",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "shouchankichijojihanare",
+   "name": "焼き鳥しょうちゃん",
+   "ig": "shouchankichijojihanare",
+   "x": null,
+   "topic": "kjwatch7q-shouchankichijojihanare",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "bookroomgallery",
+   "name": "ブックルーム（本屋）",
+   "ig": "bookroomgallery",
+   "x": null,
+   "topic": "kjwatch7q-bookroomgallery",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "kiki_kichijoji",
+   "name": "KIKi（カフェ&ドーナツ）",
+   "ig": "kiki_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-kiki_kichijoji",
+   "status": "ok",
+   "lat": null,
+   "lng": null,
+   "notices": [
+    {
+     "at": "2026-11-30T18:56+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "DECEMBER SCHEDULE 🗓️🎄\n\n12月の営業スケジュールのお知らせです。\n\n今年もいよいよ最後の月。\nクリスマスに、年末に、心踊る季節を\nKIKiと一緒に楽しんでいただけたらうれしいです♡\n\n🌑 12/9 新月うさぎドーナツ🐰\n🌕 12/24 満月うさぎドーナツ🐰🎄\n🍩 12/20 DONUT DAY｜Christmas\nクリスマス限定のドーナツやフードをお楽しみに🎄\n\n【年末年始休業】\n12/30・31\n年始は 1/6（",
+     "url": "https://www.instagram.com/p/DgXHaN-yJTu/",
+     "channel": "ig_feed"
+    }
+   ],
    "image_post": null
   }
  ]
