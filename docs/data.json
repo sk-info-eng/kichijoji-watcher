@@ -1,0 +1,375 @@
+{
+ "updated": "2026-12-07T21:58+09:00",
+ "all_topic": "kjwatch7q-all",
+ "shops": [
+  {
+   "id": "chinraitei",
+   "name": "珍来亭",
+   "ig": "chinraitei",
+   "x": "chinraitei",
+   "topic": "kjwatch7q-chinraitei",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "hopekenhonpo",
+   "name": "ホープ軒本舗 吉祥寺店",
+   "ig": "hopekenhonpo",
+   "x": "hopekenhonpo",
+   "topic": "kjwatch7q-hopekenhonpo",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-25T10:12+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "📢 12月定休日・冬季休業のお知らせ\n\nいつもホープ軒本舗をご利用いただきありがとうございます😊\n\n📅 冬季休業のお知らせ\n🗓️ 12月30日〜1月3日\n\n上記期間は店舗休業とさせていただきます。\n\n📦 ECサイト 年内発送について\n\n🚚 年内発送最終受付\n12月28日（日）12:00までのご注文分\n\n⏰ 12月28日（日）12:00以降のご注文は、1月4日以降、順次発送となります。\n\n年末年始のお取り寄せをご予定のお客様は、お早めにご",
+     "url": "https://www.instagram.com/p/DgJUeOSTtTv/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "kichijoji_ryuka",
+   "name": "吉祥寺 龍華",
+   "ig": "kichijoji.ryuka",
+   "x": "kichijojiryuka",
+   "topic": "kjwatch7q-kichijoji_ryuka",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-25T07:40+09:00",
+     "kinds": [
+      "休業",
+      "時短"
+     ],
+     "text": "定休日明けの水曜日。\n\n本日25日(水)は、店主が通院のため臨時休業します🙇‍♂️\n明日26日(木)は、昼の部のみの営業です。\n\n明後日27日(金)は、子ども食堂開催の為、臨時休業します🙇⤵️",
+     "url": "https://www.instagram.com/p/DgJDLwyzERx/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "8716_momen",
+   "name": "ハナイロモ麺 吉祥寺本店",
+   "ig": "8716_momen",
+   "x": null,
+   "topic": "kjwatch7q-8716_momen",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-30T23:53+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "📢12月の営業日のお知らせです📢\n\n⚠️今月は3日と10日の木曜日で連続して連休をいただきます\n\nまた、年末年始は12/30(水)〜1/3(月)までお休みをいただきます🙇‍♂️\n\nでき心の年越しつけそばも引き続きご予約をお待ちしております🎍\n\n今月もよろしくお願い致します🎅",
+     "url": "https://www.instagram.com/p/DgXqe47zF1Q/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "ogikubochukasoba_harukiya",
+   "name": "春木屋 吉祥寺店",
+   "ig": "ogikubochukasoba_harukiya",
+   "x": null,
+   "topic": "kjwatch7q-ogikubochukasoba_harukiya",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "dokutsuya_2003",
+   "name": "洞くつ家",
+   "ig": "dokutsuya_2003",
+   "x": "dokutsuya2003",
+   "topic": "kjwatch7q-dokutsuya_2003",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "ra_mensawada",
+   "name": "らぁ麺 さわ田",
+   "ig": "ra_mensawada",
+   "x": null,
+   "topic": "kjwatch7q-ra_mensawada",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "sd7d0d44def",
+   "name": "つけ麺 えん寺 吉祥寺総本店",
+   "ig": null,
+   "x": null,
+   "topic": "kjwatch7q-sd7d0d44def",
+   "status": "no_ig",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "scafe2957db",
+   "name": "らぁめん 真風",
+   "ig": null,
+   "x": null,
+   "topic": "kjwatch7q-scafe2957db",
+   "status": "no_ig",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "s26d9efd73b",
+   "name": "中華つけ蕎麦 でき心",
+   "ig": null,
+   "x": null,
+   "topic": "kjwatch7q-s26d9efd73b",
+   "status": "no_ig",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "momento_italian",
+   "name": "momento",
+   "ig": "momento_italian",
+   "x": null,
+   "topic": "kjwatch7q-momento_italian",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-12-04T08:40+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "【臨時休業のお知らせ】\n体調不良のため12月7日(月)まで臨時休業とさせていただきます。\nご予定くださっていたみなさまには大変申し訳ございません。",
+     "url": "https://www.instagram.com/p/DggU_JnyOgl/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "kabuna_kichijoji",
+   "name": "吉祥寺かぶ菜",
+   "ig": "kabuna_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-kabuna_kichijoji",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-19T16:07+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "酒と料理 吉祥寺かぶ菜\n\n【臨時休業のお知らせ】\nいつもご利用いただき\nありがとうございます\n誠に勝手ながら\n11月29日（日曜日）\nお休みします\nどうぞよろしくお願いいたします\n\nご予約はお電話ください。\nご来店お待ちしております。\n📞 0422-21-7514",
+     "url": "https://www.instagram.com/p/Df6f2PqOKs2/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "littlespice_kichijoji",
+   "name": "リトルスパイス",
+   "ig": "littlespice_kichijoji",
+   "x": null,
+   "topic": "kjwatch7q-littlespice_kichijoji",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-12-02T15:36+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "12月２日（水曜日）、本日は仕込のため休業いたします。\nどうぞよろしくお願いいたします。",
+     "url": "https://www.instagram.com/p/Dgb7RXLgCVu/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "patisserie_salon_de_the_goseki",
+   "name": "パティスリー ゴセキ",
+   "ig": "patisserie_salon_de_the_goseki",
+   "x": null,
+   "topic": "kjwatch7q-patisserie_salon_de_the_goseki",
+   "status": "unavailable",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "bar_fort",
+   "name": "BAR FORT",
+   "ig": "bar_fort",
+   "x": null,
+   "topic": "kjwatch7q-bar_fort",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-24T19:31+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "お知らせ\n\n本日11/24(水)は臨時休業とさせて頂きます\n11/25(木)より通常営業致します\n\n営業時間\n19:00〜4:00(last in 2:30) \n\nBAR FORT",
+     "url": "https://www.instagram.com/p/DgHvhnjyi_P/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "cafekichijojidori",
+   "name": "Cafe吉祥寺通り",
+   "ig": "cafekichijojidori",
+   "x": null,
+   "topic": "kjwatch7q-cafekichijojidori",
+   "status": "unavailable",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "rizriant",
+   "name": "米粉のお菓子屋リリアン",
+   "ig": "rizriant",
+   "x": null,
+   "topic": "kjwatch7q-rizriant",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-28T11:02+09:00",
+     "kinds": [
+      "時短"
+     ],
+     "text": "・\n・\n・\n11月最後の土曜日、今日は年内最後の夜営業となります🌙\n21時までの営業です。\n12月は夜営業はやりません。\n仕込みのため、不規則なお休みとなりますのでカレンダーをご確認ください。\n\nクリスマスクッキー並んでいます🎄\nプレゼントにぜひ。\n\nいちごのショートケーキは栃木県産のとちあいかです🍓\n\nミックスフルーツタルトは、苺、シャインマスカット、ゴールドキウイ、柿、ベリー、紅まどんなです🥧\n\nさつまいものタルト、紅玉の林檎タルト",
+     "url": "https://www.instagram.com/p/DgRIuQCmZHc/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-27T10:56+09:00",
+     "kinds": [
+      "時短"
+     ],
+     "text": "・\n・\n・\n11月の残すところ4日間となりました。\n12月は仕込みのため、不規則なお休みとなりますのでカレンダーをご確認ください。\n\nクリスマスクッキー並んでいます🎄\nプレゼントにぜひ。\n\n先週好評だったので、メープルクリームケーキ作りました🍁\nスポンジも生クリームもメープル味のコクのある甘さのケーキです。\nほんのりラム酒が香ります🥃\n\nいちごのショートケーキも作りました🍰\n栃木県産のとちあいかです🍓\n\nミックスフルーツタルトは、苺、シ",
+     "url": "https://www.instagram.com/p/DgOjNt4GVj3/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-23T10:59+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "・\n・\n・\n３連休最終日、今日もよく晴れていますが寒いですね❄️\n店内暖かくしてお待ちしております。\n\nクリスマスケーキのご予約はほぼ埋まっております。\nたくさんのご予約ありがとうございます😊\n今日で全ての受付を締め切ります。\n24.25日は全てのケーキ完売です。\n19.20日はチーズケーキ以外1〜2台くらい枠が空いてます。\n12月の定休日以外でしたらいつでも作れますので、早めのクリスマスパーティーなどの予定のある方ぜひ🎅\n\n今日は祝日",
+     "url": "https://www.instagram.com/p/DgEQXyOmeUo/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-22T11:01+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "・\n・\n・\n晴れても寒いですね🌞\nクリスマスケーキのご予約はほぼ埋まっております。\n24.25日は全てのケーキ完売です。\n19.20日はチーズケーキ以外1〜2台くらい枠が空いてます。\n12月の定休日以外でしたらいつでも作れますので、早めのクリスマスパーティーなどの予定のある方ぜひ🎅\n明日で全てのご予約の受付を終了しますので、ご検討中の方はお早めにご予約ください。\nご予約は、店頭かお電話でのみの受付となります。\nメールなどでのご予約は受け",
+     "url": "https://www.instagram.com/p/DgBr3WXmRN1/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-21T10:55+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "・\n・\n・\n昨日3箱限定で販売したお取り寄せのチーズテリーヌは完売しました🧀\nありがとうございます😊\n\nクリスマスケーキのご予約はほぼ埋まっております。\n24.25日は全てのケーキ完売です。\n11月23日（月）で全てのご予約の受付を終了しますので、ご検討中の方はお早めにご予約ください。\nご予約は、店頭かお電話でのみの受付となります。\nメールなどでのご予約は受け付けておりません。\nご予約予定の方は、【クリスマスケーキのご予約について】の投",
+     "url": "https://www.instagram.com/p/Df_GX-qGa8O/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "mojocafebluesodyssey",
+   "name": "Mojo Cafe",
+   "ig": "mojocafebluesodyssey",
+   "x": null,
+   "topic": "kjwatch7q-mojocafebluesodyssey",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-18T10:08+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "吉祥寺MojoCafe\n2026年11月後半のスケジュールです。\n\n11月18日（水）は臨時休業です。\n定休日は、月曜と火曜日\n（祝日に関係なく）\n\n特にイベントなどの特別営業はありません。\n皆様のお越しをお待ちしております。\n\nmusicbar&dining吉祥寺MojoCafe",
+     "url": "https://www.instagram.com/p/Df3ShZozNY8/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": {
+    "at": "2026-12-04T17:52+09:00",
+    "url": "https://www.instagram.com/p/DghUceXk-Sj/"
+   }
+  },
+  {
+   "id": "puputtaa_metsa",
+   "name": "ププッタメッツァ",
+   "ig": "puputtaa_metsa",
+   "x": null,
+   "topic": "kjwatch7q-puputtaa_metsa",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "umineko_yamaneko",
+   "name": "カフェ海猫山猫",
+   "ig": "umineko.yamaneko",
+   "x": null,
+   "topic": "kjwatch7q-umineko_yamaneko",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  },
+  {
+   "id": "tsubamemarkt",
+   "name": "ツバメ・マルクト",
+   "ig": "tsubamemarkt",
+   "x": null,
+   "topic": "kjwatch7q-tsubamemarkt",
+   "status": "ok",
+   "notices": [
+    {
+     "at": "2026-11-26T01:25+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "臨時休業のお知らせ\n\n店主、店長ともに体調不良のため\n11月26日(木)は臨時休業とさせていただきます。\n急なお知らせで申し訳ありません。\n何卒宜しくお願いします。",
+     "url": "https://www.instagram.com/p/DgK8yGzzpRc/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-17T15:07+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "…\n\n＜クリスマス特別開催　赤坂蚤の市 in ARK HILLS出店と臨時休業のお知らせ＞　\n\nもうクリスマスイベントが開催れる時期になりましたね。\n今回、クリスマス特別開催の赤坂蚤の市に出店させていただきます。\n\nなお当日は吉祥寺店舗はお休みとさせていただきます。また前日（11月21日 土曜日）は搬入準備のためお店の営業は17時までとさせていただきます。何卒よろしくお願い申し上げます。\n\n◇日時：2026年11月22日 日曜日　11:",
+     "url": "https://www.instagram.com/p/Df1P8rdIG1-/",
+     "channel": "ig_feed"
+    }
+   ],
+   "image_post": null
+  },
+  {
+   "id": "kichijyouji_pukupuku",
+   "name": "吉祥寺PukuPuku",
+   "ig": "kichijyouji.pukupuku",
+   "x": null,
+   "topic": "kjwatch7q-kichijyouji_pukupuku",
+   "status": "ok",
+   "notices": [],
+   "image_post": null
+  }
+ ]
+}

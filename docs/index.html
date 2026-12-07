@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吉祥寺 臨時休業ウォッチャー</title>
+<meta name="description" content="吉祥寺の個人店の臨時休業・時短・売り切れのお知らせを毎日まとめてチェック">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>吉祥寺 臨時休業ウォッチャー</h1>
+  <p class="sub">お店の公式Instagramから「臨時休業・時短・売り切れ」のお知らせを自動で集めています。<span id="updated"></span></p>
+</header>
+<nav>
+  <button id="tab-fav" class="tab active">★ お気に入り</button>
+  <button id="tab-all" class="tab">すべてのお店</button>
+  <button id="tab-help" class="tab">🔔 通知の受け取り方</button>
+</nav>
+<main>
+  <section id="list"></section>
+  <section id="help" hidden>
+    <h2>スマホに通知を届ける（無料）</h2>
+    <ol>
+      <li>無料アプリ <b>ntfy</b> を入れます（<a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a> / <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a>）。アカウント登録は不要です。</li>
+      <li>お店の「🔔 通知を受け取る」を押すと、そのお店の<b>通知チャンネル名</b>がコピーされます。</li>
+      <li>ntfyアプリの「＋」を押し、チャンネル名を貼り付けて「Subscribe」。</li>
+    </ol>
+    <p>これで、そのお店が休業などを投稿すると通知が届きます（1日数回チェック）。</p>
+    <p id="all-topic-box"></p>
+    <p class="note">パソコンなら、チャンネル名の横のリンクを開くとブラウザで通知を受け取れます。</p>
+    <h2>ご注意</h2>
+    <ul class="note">
+      <li>お知らせは文章から自動判定しているため、見落としや誤判定があります。行く前にお店の発信を確認してください。</li>
+      <li>画像だけの告知（カレンダー画像など）や、ストーリーズは読み取れません。</li>
+      <li>お気に入りはこの端末のブラウザに保存されます。</li>
+    </ul>
+  </section>
+</main>
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
