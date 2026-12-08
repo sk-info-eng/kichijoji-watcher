@@ -46,11 +46,11 @@
     return false;
   }
   function hoursHtml(s) {
-    if (!s.hours) return "";
+    if (!s.hours) return s.hours_note ? `<p class="hours muted">🕒 ${esc(s.hours_note)}</p>` : "";
     const d = jstNow(), w = WD[d.getDay()], t = s.hours[w] || "情報なし", o = openNow(s);
     const st = o === true ? '<span class="open">営業中</span>' : o === false ? '<span class="closed">営業時間外</span>' : "";
     const week = ["月", "火", "水", "木", "金", "土", "日"].map((x) => `<tr class="${x === w ? "today" : ""}"><th>${x}</th><td>${esc(s.hours[x] || "—")}</td></tr>`).join("");
-    return `<details class="hours"><summary>🕒 今日(${w}) ${esc(t)} ${st}</summary><table>${week}</table><p class="muted">Googleマップの通常の営業時間です。臨時休業などは上のお知らせを確認してください。</p></details>`;
+    return `<details class="hours"><summary>🕒 今日(${w}) ${esc(t)} ${st}</summary><table>${week}</table><p class="muted">通常の営業時間です（Googleマップ・お店のプロフィールより）。臨時休業などは上のお知らせを確認してください。</p></details>`;
   }
   const isRecent = (n) => (Date.now() - new Date(n.at)) / 864e5 <= 3;
   const hasAlert = (s) => s.notices.length && isRecent(s.notices[0]);
