@@ -67,14 +67,15 @@
           <p>${esc(n.text)}</p>
           ${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener" class="muted">元の投稿を見る ↗</a>` : ""}
         </div>`).join("");
-    } else if (s.status === "ok") {
-      body = `<p class="muted">この3週間、休業などのお知らせは見つかっていません。</p>`;
-    } else if (s.status === "no_ig") {
-      body = `<p class="muted">Instagramが未登録のため、臨時休業のお知らせは表示されません（場所と営業時間のみ）。</p>`;
-    } else if (s.status === "unavailable") {
-      body = `<p class="muted">このお店のInstagramは自動取得できないため、お知らせは表示されません。</p>`;
-    } else {
-      body = `<p class="muted">まだ取得できていません。</p>`;
+    }
+    // 状態をひとことで（3日以内に休業などのお知らせがある店は、お知らせを優先して出す）
+    if (!hasAlert(s)) {
+      const o = openNow(s), todayH = s.hours ? s.hours[WD[jstNow().getDay()]] : null;
+      const st = o === true ? `<p class="state open">🟢 通常営業中！</p>`
+        : o === false ? (todayH === "定休日" ? `<p class="state closed">本日定休日</p>` : `<p class="state closed">営業時間外</p>`)
+        : "";
+      const watch = s.status === "ok" ? "" : `<span class="muted">（臨時休業のお知らせは確認できない店です）</span>`;
+      body = (st ? st.replace("</p>", ` ${watch}</p>`) : (watch ? `<p class="muted">営業時間の情報なし ${watch}</p>` : "")) + body;
     }
     if (s.image_post) body += `<p class="muted">📷 最近、画像だけの投稿がありました（告知かもしれません）。<a href="${esc(s.image_post.url)}" target="_blank" rel="noopener">見る ↗</a></p>`;
     const links = [];
