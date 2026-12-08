@@ -6,10 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>吉祥寺 臨時休業ウォッチャー</title>
 <meta name="description" content="吉祥寺の個人店の臨時休業・時短・売り切れのお知らせを毎日まとめてチェック">
+<meta name="google-adsense-account" content="ca-pub-[REDACTED-PAN]">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-[REDACTED-PAN]" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <header>
@@ -28,6 +30,7 @@
     <div id="count" class="muted"></div>
   </div>
   <div id="map-wrap"><div id="map"></div><button id="map-big" class="map-btn" title="地図を大きく">⤢ 大きく</button></div>
+  <div class="ad-slot" id="ad-top"><!-- AD_TOP --></div>
   <div id="kana" class="kana"></div>
   <section id="list"></section>
   <section id="help" hidden>
@@ -46,11 +49,19 @@
       <li>画像だけの告知（カレンダー画像など）や、ストーリーズは読み取れません。</li>
       <li>お気に入りはこの端末のブラウザに保存されます。</li>
     </ul>
+    <h2 id="privacy">プライバシーポリシー・運営者</h2>
+    <div class="note">
+      <p>このサイトは、第三者配信の広告サービス「Google AdSense」を利用しています。広告配信事業者（Googleなど）は、ユーザーの興味に合わせた広告を表示するために Cookie を使うことがあります。Cookie を使うことで、このサイトや他のサイトへの過去のアクセス情報に基づいて広告が配信されます。</p>
+      <p>パーソナライズ広告は <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google の広告設定</a> で無効にできます。また <a href="https://www.aboutads.info/" target="_blank" rel="noopener">www.aboutads.info</a> で第三者配信事業者の Cookie を無効にできます。詳しくは <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">Google の広告に関するポリシー</a> をご覧ください。</p>
+      <p>お気に入りはお使いの端末のブラウザにだけ保存され、運営者には送られません。</p>
+      <p>運営：吉祥寺 臨時休業ウォッチャー（個人運営）／お問い合わせ：<a href="https://github.com/sk-info-eng/kichijoji-watcher/issues" target="_blank" rel="noopener">GitHub の Issues</a></p>
+    </div>
   </section>
+  <div class="ad-slot" id="ad-bottom"><!-- AD_BOTTOM --></div>
 </main>
 <div id="toast" hidden></div>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>
