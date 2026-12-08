@@ -1,1 +1,1 @@
-google.com, pub-[REDACTED-PAN], DIRECT, f08c47fec0942fa0
+google.com, pub-5697674722051274, DIRECT, f08c47fec0942fa0
