@@ -1,6 +1,6 @@
 (() => {
   const FAV_KEY = "kw_favs";
-  let data = null, mode = "fav", query = "", genre = "", onlyAlert = false, onlyOpen = false, sortBy = "kana";
+  let kanaRow = "あ", data = null, mode = "fav", query = "", genre = "", onlyAlert = false, onlyOpen = false, sortBy = "kana";
   const favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -92,20 +92,20 @@
   let map = null, cluster = null;
   const markers = {};
   function initMap() {
-    map = L.map($("map"), { scrollWheelZoom: false, tap: true }).setView([35.7035, 139.5795], 16);
-    const pale = L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
-      maxZoom: 19, maxNativeZoom: 18, attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">地理院タイル</a>' });
-    const osm = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    map = L.map($("map"), { scrollWheelZoom: false, tap: true, zoomControl: true, attributionControl: true }).setView([35.7035, 139.5795], 16);
+    const pale = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
+    const osm = L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg", {
+      maxZoom: 19, maxNativeZoom: 18, attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">地理院タイル（写真）</a>' });
     pale.addTo(map);
     // 地図の種類きりかえ（画像を使わないボタン）
     const sw = L.control({ position: "topright" });
     sw.onAdd = () => {
       const d = L.DomUtil.create("div", "leaflet-bar leaflet-control tile-switch");
-      d.innerHTML = '<a href="#" role="button">くわしい地図</a>';
+      d.innerHTML = '<a href="#" role="button">航空写真</a>';
       L.DomEvent.on(d, "click", (e) => { L.DomEvent.preventDefault(e); L.DomEvent.stopPropagation(e);
         const toOsm = map.hasLayer(pale); map.removeLayer(toOsm ? pale : osm); (toOsm ? osm : pale).addTo(map);
-        d.firstChild.textContent = toOsm ? "シンプル地図" : "くわしい地図"; });
+        d.firstChild.textContent = toOsm ? "地図" : "航空写真"; });
       return d;
     };
     sw.addTo(map);
@@ -124,10 +124,13 @@
     map.on("locationfound", (e) => { if (me) me.remove(); me = L.marker(e.latlng, { icon: L.divIcon({ className: "", html: '<div class="me"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }), interactive: false }).addTo(map); });
     map.on("locationerror", () => toast("現在地を取得できませんでした"));
     const lg = L.control({ position: "bottomleft" });
-    lg.onAdd = () => { const d = L.DomUtil.create("div", "legend leaflet-bar"); d.style.background = "#fff"; d.style.padding = "2px 8px";
-      d.innerHTML = '<i style="background:#d9534f"></i>3日以内にお知らせ<i style="background:#9aa0a6"></i>なし<i style="background:#fff;box-shadow:0 0 0 2px #f5b301"></i>お気に入り'; return d; };
+    lg.onAdd = () => { const d = L.DomUtil.create("div", "legend");
+      d.innerHTML = '<span><i class="pin"></i>お店</span><span><i class="pin alert"></i>3日以内にお知らせ</span><span><i class="pin fav"></i>お気に入り</span>'; return d; };
     lg.addTo(map);
-    cluster = L.markerClusterGroup ? L.markerClusterGroup({ disableClusteringAtZoom: 18, maxClusterRadius: 40, showCoverageOnHover: false, spiderfyOnMaxZoom: true }) : L.layerGroup();
+    cluster = L.markerClusterGroup ? L.markerClusterGroup({ disableClusteringAtZoom: 17, maxClusterRadius: 36, showCoverageOnHover: false, spiderfyOnMaxZoom: true,
+      iconCreateFunction: (c) => { const n = c.getChildCount(), alert = c.getAllChildMarkers().some((m) => m.options.alert);
+        const sz = n < 10 ? 30 : n < 50 ? 36 : 42;
+        return L.divIcon({ className: "", html: `<div class="clu${alert ? " alert" : ""}" style="width:${sz}px;height:${sz}px">${n}</div>`, iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2] }); } }) : L.layerGroup();
     cluster.addTo(map);
   }
   function popupHtml(s) {
@@ -149,8 +152,8 @@
       if (s.lat == null || s.lng == null) continue;
       const recent = hasAlert(s);
       const cls = "pin" + (recent ? " alert" : "") + (favs.has(s.id) ? " fav" : "");
-      const icon = L.divIcon({ className: "", html: `<div class="${cls}"></div>`, iconSize: [20, 20], iconAnchor: [10, 10] });
-      const m = L.marker([s.lat, s.lng], { icon, zIndexOffset: recent ? 1000 : 0, title: s.name })
+      const icon = L.divIcon({ className: "", html: `<div class="${cls}">${favs.has(s.id) ? "★" : ""}</div>`, iconSize: [18, 18], iconAnchor: [9, 9] });
+      const m = L.marker([s.lat, s.lng], { icon, alert: recent, zIndexOffset: recent ? 1000 : favs.has(s.id) ? 500 : 0, title: s.name })
         .bindPopup(() => popupHtml(s)).bindTooltip(s.name, { direction: "top", offset: [0, -8], className: "pin-label" });
       markers[s.id] = m;
       cluster.addLayer(m);
@@ -206,8 +209,12 @@
     const groups = new Map();
     for (const s of shops) { const r = rowOf(s); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(s); }
     const order = [...ROWS.map((r) => r[0]), "英数"];
-    $("kana").innerHTML = order.map((h) => groups.has(h) ? `<a href="#row-${h}" data-row="${h}">${h}</a>` : `<span>${h}</span>`).join("");
-    $("list").innerHTML = order.filter((h) => groups.has(h)).map((h) =>
+    // 検索中・お気に入りタブでは全部、それ以外は選んだ行だけ表示（切替方式）
+    const cur = query || mode === "fav" ? "全" : (kanaRow === "全" || groups.has(kanaRow) ? kanaRow : order.find((h) => groups.has(h)));
+    $("kana").innerHTML = `<a href="#" data-row="全" class="${cur === "全" ? "on" : ""}">全</a>` +
+      order.map((h) => groups.has(h) ? `<a href="#" data-row="${h}" class="${cur === h ? "on" : ""}">${h}<small>${groups.get(h).length}</small></a>` : `<span>${h}</span>`).join("");
+    const show = cur === "全" ? order.filter((h) => groups.has(h)) : [cur];
+    $("list").innerHTML = show.map((h) =>
       `<h3 class="rowhead" id="row-${h}">${h}<span class="muted">${groups.get(h).length}店</span></h3>` + groups.get(h).map(card).join("")).join("");
   }
   function render() {
@@ -229,7 +236,7 @@
     const mp = e.target.closest("[data-map]");
     if (mp) { showOnMap(mp.dataset.map); return; }
     const row = e.target.closest("[data-row]");
-    if (row) { e.preventDefault(); const h = $("row-" + row.dataset.row); if (h) window.scrollTo({ top: h.getBoundingClientRect().top + scrollY - $("tools").offsetHeight - document.querySelector("nav").offsetHeight - 6, behavior: "smooth" }); return; }
+    if (row) { e.preventDefault(); kanaRow = row.dataset.row; if (query) { query = ""; $("q").value = ""; } render(); return; }
     const g = e.target.closest("[data-genre]");
     if (g) { genre = g.dataset.genre; render(); return; }
     const so = e.target.closest("[data-sort]");
@@ -264,7 +271,14 @@
   $("tab-all").onclick = () => { mode = "all"; render(); };
   $("tab-help").onclick = () => { mode = "help"; render(); };
 
-  fetch("data.json?" + Date.now()).then((r) => r.json()).then((d) => {
+  // 営業時間は GitHub Actions が Google Places API（公式）で月1回取った hours.json を優先する
+  const hoursP = fetch("hours.json?" + Date.now()).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  fetch("data.json?" + Date.now()).then((r) => r.json()).then(async (d) => {
+    const hj = await hoursP;
+    if (hj && hj.shops) for (const s of d.shops) {
+      if (hj.shops[s.id]) s.hours = hj.shops[s.id];
+      else if (s.hours_src !== "ig") delete s.hours;
+    }
     data = d;
     $("updated").textContent = `（最終更新 ${fmt(d.updated)}）`;
     if (d.all_topic) $("all-topic-box").innerHTML = `全店まとめて受け取るチャンネル：<code>${esc(d.all_topic)}</code> <a href="${ntfyUrl(d.all_topic)}" target="_blank" rel="noopener">ブラウザで開く ↗</a>`;
