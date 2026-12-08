@@ -1,5 +1,6 @@
 """Google Places API (New)（公式API）で全店の通常の営業時間を取り、docs/hours.json に書く。
 GitHub Actions から月1回実行。キーはリポジトリの Secret GOOGLE_PLACES_API_KEY。
+- 無料枠を守るため、1回に取り直すのは LIMIT 店まで。確認日が古い店から順に回し、前回までの結果は残す。
 - 店の座標から150m以内で一番近い候補だけ採用（取り違え防止）。place_id は .github/place_ids.json にキャッシュ。
 """
 import json, math, os, sys, time, datetime, pathlib, urllib.request
@@ -42,12 +43,19 @@ def main():
         sys.exit(1)
     shops = json.loads((ROOT / "docs" / "data.json").read_text(encoding="utf-8"))["shops"]
     ids = json.loads(IDS.read_text(encoding="utf-8")) if IDS.exists() else {}
-    res, miss = {}, []
-    for s in shops:
-        if s.get("lat") is None:
-            continue
+    prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    res, checked, miss = prev.get("shops", {}), prev.get("checked", {}), []
+    limit = int(os.environ.get("LIMIT", "400"))
+    today = datetime.date.today().isoformat()
+    # 2026-12-08 に取得済みの店（初回の取得・一括取得）は、その日を確認日とみなす
+    first_day = "2026-12-08"
+    def last(s):
+        return checked.get(s["id"]) or (first_day if s["id"] in res or s.get("hours_src") == "places_sweep" else "")
+    todo = sorted((s for s in shops if s.get("lat") is not None), key=last)[:limit]
+    for s in todo:
+        checked[s["id"]] = today
         try:
-            pid = ids.get(s["id"])
+            pid = ids.get(s["id"]) or s.get("place_id")
             if not pid:
                 q = s["name"].split("（")[0] + " 吉祥寺"
                 r = call("https://places.googleapis.com/v1/places:searchText", key, "places.id,places.location",
