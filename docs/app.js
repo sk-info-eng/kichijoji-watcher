@@ -1,6 +1,6 @@
 (() => {
   const FAV_KEY = "kw_favs";
-  let data = null, mode = "fav", query = "", genre = "", onlyAlert = false, sortBy = "kana";
+  let data = null, mode = "fav", query = "", genre = "", onlyAlert = false, onlyOpen = false, sortBy = "kana";
   const favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -23,6 +23,34 @@
     const d = new Date(iso);
     const w = "日月火水木金土"[d.getDay()];
     return `${d.getMonth() + 1}/${d.getDate()}(${w}) ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  }
+  // ---------- 通常の営業時間（Googleマップより） ----------
+  const WD = ["日", "月", "火", "水", "木", "金", "土"];
+  const jstNow = () => { const d = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000); return d; };
+  const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+  function ranges(txt) {
+    if (!txt) return null;
+    if (/24時間/.test(txt)) return [[0, 1440]];
+    const out = [];
+    for (const m of txt.matchAll(/(\d{1,2}:\d{2})〜(\d{1,2}:\d{2})/g)) { let a = toMin(m[1]), b = toMin(m[2]); if (b <= a) b += 1440; out.push([a, b]); }
+    return out;
+  }
+  // いま営業中か: true / false / null(不明)
+  function openNow(s) {
+    if (!s.hours) return null;
+    const d = jstNow(), now = d.getHours() * 60 + d.getMinutes();
+    const today = ranges(s.hours[WD[d.getDay()]]), yest = ranges(s.hours[WD[(d.getDay() + 6) % 7]]);
+    if (today === null && yest === null) return null;
+    if ((today || []).some(([a, b]) => now >= a && now < b)) return true;
+    if ((yest || []).some(([a, b]) => b > 1440 && now + 1440 < b)) return true;
+    return false;
+  }
+  function hoursHtml(s) {
+    if (!s.hours) return "";
+    const d = jstNow(), w = WD[d.getDay()], t = s.hours[w] || "情報なし", o = openNow(s);
+    const st = o === true ? '<span class="open">営業中</span>' : o === false ? '<span class="closed">営業時間外</span>' : "";
+    const week = ["月", "火", "水", "木", "金", "土", "日"].map((x) => `<tr class="${x === w ? "today" : ""}"><th>${x}</th><td>${esc(s.hours[x] || "—")}</td></tr>`).join("");
+    return `<details class="hours"><summary>🕒 今日(${w}) ${esc(t)} ${st}</summary><table>${week}</table><p class="muted">Googleマップの通常の営業時間です。臨時休業などは上のお知らせを確認してください。</p></details>`;
   }
   const isRecent = (n) => (Date.now() - new Date(n.at)) / 864e5 <= 3;
   const hasAlert = (s) => s.notices.length && isRecent(s.notices[0]);
@@ -55,6 +83,7 @@
     return `<div class="card ${hasAlert(s) ? "alert" : ""}" id="card-${esc(s.id)}">
       <div class="row"><span class="name">${esc(s.name)}${s.genre ? `<span class="genre">${esc(s.genre)}</span>` : ""}</span>
         <button class="star ${fav ? "on" : ""}" data-fav="${esc(s.id)}" aria-label="お気に入り">${fav ? "★" : "☆"}</button></div>
+      ${hoursHtml(s)}
       ${body}
       <div class="actions">${links.join("")}</div></div>`;
   }
@@ -106,6 +135,7 @@
     return `<b>${esc(s.name)}</b>${s.genre ? ` <span class="muted">${esc(s.genre)}</span>` : ""}<br>` + (n
       ? `${n.kinds.map((k) => `<span class="badge ${kindClass[k] || ""}">${esc(k)}</span>`).join("")}<span class="muted">${fmt(n.at)}</span><br>${esc(n.text.slice(0, 60))}…`
       : `<span class="muted">最近のお知らせなし</span>`) +
+      (s.hours ? `<br><span class="muted">🕒 今日 ${esc(s.hours[WD[jstNow().getDay()]] || "情報なし")}</span>` : "") +
       `<br><a href="#card-${esc(s.id)}" data-jump="${esc(s.id)}">詳しく見る ↓</a>　<a href="#" data-fav="${esc(s.id)}">${favs.has(s.id) ? "★ お気に入り済み" : "☆ お気に入りに追加"}</a>`;
   }
   let lastKey = "";
@@ -127,7 +157,7 @@
       pts.push([s.lat, s.lng]);
     }
     // 絞り込みが変わったときだけ表示範囲を合わせる（お気に入り切替で地図が動かないように）
-    const key = mode + "|" + query + "|" + genre + "|" + onlyAlert;
+    const key = mode + "|" + query + "|" + genre + "|" + onlyAlert + "|" + onlyOpen;
     if (pts.length && key !== lastKey) map.fitBounds(pts, { padding: [24, 24], maxZoom: 17 });
     lastKey = key;
     setTimeout(() => map.invalidateSize(), 0);
@@ -148,6 +178,7 @@
     if (query) { const q = norm(query); shops = shops.filter((s) => norm(s.name).includes(q) || norm(s.yomi).includes(q) || norm(s.genre).includes(q) || norm(s.ig).includes(q)); }
     if (genre) shops = shops.filter((s) => s.genre === genre);
     if (onlyAlert) shops = shops.filter(hasAlert);
+    if (onlyOpen) shops = shops.filter((s) => openNow(s) === true && !(hasAlert(s) && s.notices[0].kinds.includes("休業")));
     if (sortBy === "kana") shops.sort((a, b) => norm(a.yomi || a.name).localeCompare(norm(b.yomi || b.name), "ja"));
     else shops.sort((a, b) => (b.notices[0]?.at || "").localeCompare(a.notices[0]?.at || ""));
     return shops;
@@ -159,6 +190,7 @@
       `<button class="chip ${sortBy === "kana" ? "on" : ""}" data-sort="kana">あいうえお順</button>` +
       `<button class="chip ${sortBy === "new" ? "on" : ""}" data-sort="new">お知らせが新しい順</button>` +
       `<button class="chip ${onlyAlert ? "on" : ""}" data-alert="1">⚠ 3日以内にお知らせ (${nAlert})</button>` +
+      (data.shops.some((s) => s.hours) ? `<button class="chip ${onlyOpen ? "on" : ""}" data-open="1">🕒 いま営業中</button>` : "") +
       `<button class="chip ${genre ? "" : "on"}" data-genre="">ジャンル: すべて</button>` +
       genres.map((g) => `<button class="chip ${genre === g ? "on" : ""}" data-genre="${esc(g)}">${esc(g)}</button>`).join("");
   }
@@ -203,6 +235,7 @@
     const so = e.target.closest("[data-sort]");
     if (so) { sortBy = so.dataset.sort; render(); return; }
     if (e.target.closest("[data-alert]")) { onlyAlert = !onlyAlert; render(); return; }
+    if (e.target.closest("[data-open]")) { onlyOpen = !onlyOpen; render(); return; }
     const t = e.target.closest("[data-topic]");
     if (t) {
       try { await navigator.clipboard.writeText(t.dataset.topic); toast("通知チャンネル名をコピーしました。ntfyアプリで「＋」→貼り付け"); }
