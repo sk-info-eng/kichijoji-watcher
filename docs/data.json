@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:03+09:00",
+ "updated": "2026-12-09T08:02+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -5687,12 +5687,12 @@
    "image_post": null
   },
   {
-   "id": "s57460cd1f9",
+   "id": "yoin_kichijoji",
    "name": "よいん YOIN",
-   "ig": null,
+   "ig": "yoin_kichijoji",
    "x": null,
-   "topic": "kjwatch7q-s57460cd1f9",
-   "status": "no_ig",
+   "topic": "kjwatch7q-yoin_kichijoji",
+   "status": "ok",
    "lat": 35.7011376,
    "lng": 139.5834595,
    "yomi": "よいんYOIN",
@@ -20707,12 +20707,12 @@
    "image_post": null
   },
   {
-   "id": "sabca1b752d",
+   "id": "lileauxpains",
    "name": "リールオパン l’île aux pains",
-   "ig": null,
+   "ig": "lileauxpains",
    "x": null,
-   "topic": "kjwatch7q-sabca1b752d",
-   "status": "no_ig",
+   "topic": "kjwatch7q-lileauxpains",
+   "status": "ok",
    "lat": 35.7054459,
    "lng": 139.584207,
    "yomi": "りーるおぱんl’îleauxpains",
@@ -20727,12 +20727,12 @@
    "image_post": null
   },
   {
-   "id": "s6b77218637",
+   "id": "lightupcoffee",
    "name": "LIGHT UP COFFEE Kichijoji",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s6b77218637",
-   "status": "no_ig",
+   "ig": "lightupcoffee",
+   "x": "lightupcoffee",
+   "topic": "kjwatch7q-lightupcoffee",
+   "status": "ok",
    "lat": 35.7054544,
    "lng": 139.5725176,
    "yomi": "LIGHTUPCOFFEEKichijoji",
@@ -20751,7 +20751,26 @@
    "hours_from": null,
    "place_id": "ChIJe-TeakzuGGAR7ZrlpUdY69g",
    "web": "https://lightupcoffee.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_kichijoji",
-   "notices": [],
+   "notices": [
+    {
+     "at": "2026-12-07T19:32+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "【LIGHT UP COFFEEのコーヒー福袋】\n\n今年も福袋の予約販売が始まりました！\n\n今年川野も訪問させてもらったエルサルバドルのサンタロサ農園の、とっても華やかなパカマラハニー。エチオピアで冷たい川の水に浸してつくられた、非常に綺麗なナチュラルプロセスなど。年始にふさわしい豪華な豆たちでご用意しました。\n\n5種セットには、この福袋限定カラーのロゴ入りV60ドリッパーをお付けしています。\n\n数量限定のためお早めに✨ オンラインスト",
+     "url": "https://www.instagram.com/p/DgpOJ2UFyo9/",
+     "channel": "ig_feed"
+    },
+    {
+     "at": "2026-11-27T19:31+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "＼店舗でも🎉コーヒー豆半額のBlack Fridayセール 開催中／\n\nただ今LIGHT UP COFFEEのオンラインストアと店舗にて、対象のコーヒー豆が半額、COFFEE BAG 7個入りが半額となるBlack Fridayセールが開催中！\n\n個性豊かな産地ごとのコーヒーの中から、ぜひお好みの風味のものや、飲んだことのない豆を選んでみてください。\n\n1年に1度の半額セールですので、たくさんのアクセス・ご注文が予想されます。それぞれの",
+     "url": "https://www.instagram.com/p/DgPeK3YjeMO/",
+     "channel": "ig_feed"
+    }
+   ],
    "image_post": null
   },
   {
@@ -20811,12 +20830,12 @@
    "image_post": null
   },
   {
-   "id": "se426550b4e",
+   "id": "vision_whiskybar",
    "name": "Vision Whisky bar 吉祥寺",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-se426550b4e",
-   "status": "no_ig",
+   "ig": "vision_whiskybar",
+   "x": "vision_whisky",
+   "topic": "kjwatch7q-vision_whiskybar",
+   "status": "ok",
    "lat": 35.705494,
    "lng": 139.579518,
    "yomi": "VisionWhiskybarきちじょうじ",
@@ -20867,12 +20886,12 @@
    "image_post": null
   },
   {
-   "id": "s404b4af841",
+   "id": "tempura_wakayama_kichijoji",
    "name": "天ぷら わかやま 吉祥寺",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s404b4af841",
-   "status": "no_ig",
+   "ig": "tempura.wakayama_kichijoji",
+   "x": "tempurawakayama",
+   "topic": "kjwatch7q-tempura_wakayama_kichijoji",
+   "status": "ok",
    "lat": 35.7055065,
    "lng": 139.5771464,
    "yomi": "てんぷらわかやまきちじょうじ",
@@ -21223,12 +21242,12 @@
    "image_post": null
   },
   {
-   "id": "s8a59437f68",
+   "id": "crispsaladworks",
    "name": "クリスプサラダワークス 吉祥寺店 CRISP SALAD WORKS",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s8a59437f68",
-   "status": "no_ig",
+   "ig": "crispsaladworks",
+   "x": "crispsaladworks",
+   "topic": "kjwatch7q-crispsaladworks",
+   "status": "ok",
    "lat": 35.7057268,
    "lng": 139.5767627,
    "yomi": "くりすぷさらだわーくすきちじょうじてんCRISPSALADWORKS",
@@ -21247,7 +21266,17 @@
    "hours_from": null,
    "place_id": "ChIJ_5DsXYTvGGARmjll8xwLYis",
    "web": "https://crisp.co.jp/",
-   "notices": [],
+   "notices": [
+    {
+     "at": "2026-12-07T11:00+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "🥗\nランチの気分って、日によって違いますよね。\n「お肉とごはんでがっつり食べたい、でもヘルシーにもいきたい」\nそんな日にぴったりな新メニューが、12月9日（水）からクリスプに登場します！\n\nクリスプの新メニュー👇\n（イートイン／テイクアウト価格）\n\n🍱 選べるデリプレート　1,280円\nメインを1つ、サイドを2つ選んで、雑穀ワイルドライスとロースト野菜を合わせたプレートです。お肉とごはんでお腹はしっかり満たされるし、野菜もたっぷり食べら",
+     "url": "https://www.instagram.com/p/DgoTmDKiHko/",
+     "channel": "ig_feed"
+    }
+   ],
    "image_post": null
   },
   {
@@ -21279,12 +21308,12 @@
    "image_post": null
   },
   {
-   "id": "s145c40868e",
+   "id": "p2b_haus",
    "name": "P2B Haus 吉祥寺",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s145c40868e",
-   "status": "no_ig",
+   "ig": "p2b.haus",
+   "x": "p2bhaus",
+   "topic": "kjwatch7q-p2b_haus",
+   "status": "ok",
    "lat": 35.7057587,
    "lng": 139.5777174,
    "yomi": "P2BHausきちじょうじ",
@@ -21303,7 +21332,17 @@
    "hours_from": null,
    "place_id": "ChIJw4vebmjvGGAREz_6zazGEW4",
    "web": "https://kichijoji.p2b.haus/",
-   "notices": [],
+   "notices": [
+    {
+     "at": "2026-12-07T21:25+09:00",
+     "kinds": [
+      "売り切れ"
+     ],
+     "text": "🍺 こは酔いP2B 第5弾 開催！\n12/10(木)〜12/15(火)の期間限定で開催します！🎉\n今回のスペシャルビールは、今年のビア・ブラボー！+plusで出された、\n\nAPE BREWING ape_brewing × 漫画『琥珀の夢で酔いましょう Cheers!』 kohayoi_beer コラボビールの 「白熊の変身 Cheers!」 🐻‍❄️\n\n関東で唯一開栓です！！✨✨\n\nアイスクリームを使用した、「ビールじゃないビール」が",
+     "url": "https://www.instagram.com/p/DgpaYchpBIf/",
+     "channel": "ig_feed"
+    }
+   ],
    "image_post": null
   },
   {
@@ -21422,7 +21461,7 @@
    "id": "sb050f8aa40",
    "name": "TEA MARKET Gclef 吉祥寺本店",
    "ig": null,
-   "x": null,
+   "x": "gclef_tea",
    "topic": "kjwatch7q-sb050f8aa40",
    "status": "no_ig",
    "lat": 35.7058193,
@@ -21475,12 +21514,12 @@
    "image_post": null
   },
   {
-   "id": "s0f4a58cb43",
+   "id": "hikiniku_to_come",
    "name": "挽肉と米",
-   "ig": null,
+   "ig": "hikiniku.to.come",
    "x": null,
-   "topic": "kjwatch7q-s0f4a58cb43",
-   "status": "no_ig",
+   "topic": "kjwatch7q-hikiniku_to_come",
+   "status": "ok",
    "lat": 35.7058316,
    "lng": 139.5777871,
    "yomi": "ひきにくとこめ",
@@ -21503,12 +21542,12 @@
    "image_post": null
   },
   {
-   "id": "seea4ad0f2a",
+   "id": "17841406530120480",
    "name": "リベルテ・パティスリー・ブーランジェリー 東京本店",
-   "ig": null,
+   "ig": "17841406530120480",
    "x": null,
-   "topic": "kjwatch7q-seea4ad0f2a",
-   "status": "no_ig",
+   "topic": "kjwatch7q-17841406530120480",
+   "status": "unavailable",
    "lat": 35.7058765,
    "lng": 139.5773157,
    "yomi": "りべるて・ぱてぃすりー・ぶーらんじぇりーとうきょうほんてん",
@@ -21699,12 +21738,12 @@
    "image_post": null
   },
   {
-   "id": "s786052b09a",
+   "id": "london_boardgame_cafe",
    "name": "ボードゲームカフェ ロンドン",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s786052b09a",
-   "status": "no_ig",
+   "ig": "london_boardgame_cafe",
+   "x": "BGCafe_London",
+   "topic": "kjwatch7q-london_boardgame_cafe",
+   "status": "ok",
    "lat": 35.7060013,
    "lng": 139.5789614,
    "yomi": "ぼーどげーむかふぇろんどん",
@@ -21811,12 +21850,12 @@
    "image_post": null
   },
   {
-   "id": "sda03bdd80f",
+   "id": "king_kale_salad",
    "name": "サラダ＆ブリトー ケールの王様 吉祥寺 Kichijoji Tokyo",
-   "ig": null,
+   "ig": "king_kale_salad",
    "x": null,
-   "topic": "kjwatch7q-sda03bdd80f",
-   "status": "no_ig",
+   "topic": "kjwatch7q-king_kale_salad",
+   "status": "unavailable",
    "lat": 35.7060181,
    "lng": 139.5782488,
    "yomi": "さらだ＆ぶりとーけーるのおうさまきちじょうじKichijojiTokyo",
@@ -22131,12 +22170,12 @@
    "image_post": null
   },
   {
-   "id": "sc3678aec09",
+   "id": "digbowl_kichijoji",
    "name": "ディグボウル吉祥寺",
-   "ig": null,
+   "ig": "digbowl.kichijoji",
    "x": null,
-   "topic": "kjwatch7q-sc3678aec09",
-   "status": "no_ig",
+   "topic": "kjwatch7q-digbowl_kichijoji",
+   "status": "ok",
    "lat": 35.7062134,
    "lng": 139.5785335,
    "yomi": "でぃぐぼうるきちじょうじ",
@@ -22187,12 +22226,12 @@
    "image_post": null
   },
   {
-   "id": "s8e092a9eef",
+   "id": "rigoletto_kichijoji",
    "name": "Cafe RIGOLETTO",
-   "ig": null,
+   "ig": "rigoletto_kichijoji",
    "x": null,
-   "topic": "kjwatch7q-s8e092a9eef",
-   "status": "no_ig",
+   "topic": "kjwatch7q-rigoletto_kichijoji",
+   "status": "ok",
    "lat": 35.7062562,
    "lng": 139.577797,
    "yomi": "CafeRIGOLETTO",
@@ -22271,12 +22310,12 @@
    "image_post": null
   },
   {
-   "id": "sb87d06f628",
+   "id": "aux_magnifique2022",
    "name": "aux magnifiqueオーマニフィック",
-   "ig": null,
+   "ig": "aux_magnifique2022",
    "x": null,
-   "topic": "kjwatch7q-sb87d06f628",
-   "status": "no_ig",
+   "topic": "kjwatch7q-aux_magnifique2022",
+   "status": "ok",
    "lat": 35.7062925,
    "lng": 139.5759683,
    "yomi": "auxmagnifiqueおーまにふぃっく",
@@ -22355,12 +22394,12 @@
    "image_post": null
   },
   {
-   "id": "s2d248ef72b",
+   "id": "billyscafe_insta",
    "name": "BILLY's CAFE",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s2d248ef72b",
-   "status": "no_ig",
+   "ig": "billyscafe_insta",
+   "x": "billys_cafe",
+   "topic": "kjwatch7q-billyscafe_insta",
+   "status": "ok",
    "lat": 35.7063813,
    "lng": 139.5810116,
    "yomi": "BILLY'sCAFE",
@@ -22439,12 +22478,12 @@
    "image_post": null
   },
   {
-   "id": "sd4da224669",
+   "id": "dansdixans2003",
    "name": "Dans Dix ans",
-   "ig": null,
+   "ig": "dansdixans2003",
    "x": null,
-   "topic": "kjwatch7q-sd4da224669",
-   "status": "no_ig",
+   "topic": "kjwatch7q-dansdixans2003",
+   "status": "unavailable",
    "lat": 35.7064802,
    "lng": 139.5760764,
    "yomi": "DansDixans",
@@ -22607,12 +22646,12 @@
    "image_post": null
   },
   {
-   "id": "s1e3b93993b",
+   "id": "marmot_mura",
    "name": "MaMo Café",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s1e3b93993b",
-   "status": "no_ig",
+   "ig": "marmot_mura",
+   "x": "marmotmura",
+   "topic": "kjwatch7q-marmot_mura",
+   "status": "ok",
    "lat": 35.7066431,
    "lng": 139.5762556,
    "yomi": "MaMoCafé",
@@ -22711,12 +22750,12 @@
    "image_post": null
   },
   {
-   "id": "sbb468010aa",
+   "id": "carabe_insta",
    "name": "Caravan's Base（きゃらべ）",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-sbb468010aa",
-   "status": "no_ig",
+   "ig": "carabe_insta",
+   "x": "CaravansBase",
+   "topic": "kjwatch7q-carabe_insta",
+   "status": "ok",
    "lat": 35.7068028,
    "lng": 139.5784638,
    "yomi": "Caravan'sBase（きゃらべ）",
@@ -22927,12 +22966,12 @@
    "image_post": null
   },
   {
-   "id": "sd9a41d8636",
+   "id": "cafetelier_",
    "name": "カフェトリエ",
-   "ig": null,
+   "ig": "cafetelier_",
    "x": null,
-   "topic": "kjwatch7q-sd9a41d8636",
-   "status": "no_ig",
+   "topic": "kjwatch7q-cafetelier_",
+   "status": "ok",
    "lat": 35.7069262,
    "lng": 139.5784045,
    "yomi": "かふぇとりえ",
@@ -22955,12 +22994,12 @@
    "image_post": null
   },
   {
-   "id": "se090fe28c3",
+   "id": "lamunedou",
    "name": "吉祥寺Lamunedou",
-   "ig": null,
+   "ig": "lamunedou",
    "x": null,
-   "topic": "kjwatch7q-se090fe28c3",
-   "status": "no_ig",
+   "topic": "kjwatch7q-lamunedou",
+   "status": "ok",
    "lat": 35.7071001,
    "lng": 139.5842561,
    "yomi": "きちじょうじLamunedou",
@@ -23003,12 +23042,12 @@
    "image_post": null
   },
   {
-   "id": "s7755a663c4",
+   "id": "kichijoji_spiral_0701",
    "name": "オイスターバル吉祥寺スパイラル",
-   "ig": null,
+   "ig": "kichijoji_spiral.0701",
    "x": null,
-   "topic": "kjwatch7q-s7755a663c4",
-   "status": "no_ig",
+   "topic": "kjwatch7q-kichijoji_spiral_0701",
+   "status": "ok",
    "lat": 35.707407,
    "lng": 139.5781971,
    "yomi": "おいすたーばるきちじょうじすぱいらる",
@@ -23239,12 +23278,12 @@
    "image_post": null
   },
   {
-   "id": "sb4075b724c",
+   "id": "kichijoji_osushiyasan",
    "name": "吉祥寺おすしやさん",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-sb4075b724c",
-   "status": "no_ig",
+   "ig": "kichijoji_osushiyasan",
+   "x": "kichijoji_sushi",
+   "topic": "kjwatch7q-kichijoji_osushiyasan",
+   "status": "unavailable",
    "lat": 35.7080223,
    "lng": 139.5778743,
    "yomi": "きちじょうじおすしやさん",
@@ -23323,12 +23362,12 @@
    "image_post": null
   },
   {
-   "id": "s93bf71de01",
+   "id": "artcenter_ongoing",
    "name": "Ongoing Cafe",
-   "ig": null,
-   "x": null,
-   "topic": "kjwatch7q-s93bf71de01",
-   "status": "no_ig",
+   "ig": "artcenter_ongoing",
+   "x": "Ongoing_staff",
+   "topic": "kjwatch7q-artcenter_ongoing",
+   "status": "ok",
    "lat": 35.70837,
    "lng": 139.5827868,
    "yomi": "OngoingCafe",
