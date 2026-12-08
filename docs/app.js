@@ -173,7 +173,7 @@
   function showOnMap(id) {
     const m = markers[id];
     if (!m) return;
-    const top = $("map-wrap").getBoundingClientRect().top + scrollY - $("tools").offsetHeight - document.querySelector("nav").offsetHeight - 6;
+    const top = $("map-wrap").getBoundingClientRect().top + scrollY - 6;
     window.scrollTo({ top, behavior: "smooth" });
     if (cluster.zoomToShowLayer) cluster.zoomToShowLayer(m, () => m.openPopup());
     else { map.setView(m.getLatLng(), 18); m.openPopup(); }
