@@ -68,3 +68,10 @@ mark{background:#fff3a0;padding:0}
 .tile-switch a{width:auto!important;padding:0 8px;font-size:12px;white-space:nowrap}
 .leaflet-control-locate a{font-size:18px}
 input[type=search]::-webkit-search-cancel-button{display:none}
+.hours{margin-top:6px;font-size:.85rem}
+.hours summary{cursor:pointer;color:#444}
+.hours table{border-collapse:collapse;margin:4px 0 0 18px;font-size:.82rem}
+.hours th{font-weight:400;color:var(--muted);padding:1px 10px 1px 0;text-align:left}
+.hours tr.today{font-weight:700}
+.hours .open{background:#2e7d32;color:#fff;border-radius:6px;padding:0 6px;font-size:.75rem}
+.hours .closed{background:#9aa0a6;color:#fff;border-radius:6px;padding:0 6px;font-size:.75rem}
