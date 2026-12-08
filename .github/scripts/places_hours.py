@@ -46,8 +46,10 @@ def main():
     for s in shops:
         if s.get("lat") is None:
             continue
+        if s.get("hours_src") == "places_sweep":
+            continue  # 一括取得（places_sweep.py）で営業時間を取った店は、無料枠を守るため月次では取り直さない
         try:
-            pid = ids.get(s["id"])
+            pid = ids.get(s["id"]) or s.get("place_id")
             if not pid:
                 q = s["name"].split("（")[0] + " 吉祥寺"
                 r = call("https://places.googleapis.com/v1/places:searchText", key, "places.id,places.location",
