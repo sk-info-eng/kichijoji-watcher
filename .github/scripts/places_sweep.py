@@ -7,16 +7,25 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from places_hours import fmt  # 営業時間の整形は月次ジョブと共通
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-OUT = ROOT / ".github" / "sweep" / "places.json"
-S, N, W, E = 35.6990, 35.7085, 139.5725, 139.5875   # 吉祥寺駅を中心に約1.0km x 1.35km
+KIND = os.environ.get("KIND", "food")          # food（飲食店） / shops（物販・美容など）
+FULL = os.environ.get("FIELDS", "full") == "full"  # full=営業時間・サイト付き（Enterprise枠） / basic=場所と種類だけ（Pro枠）
+OUT = ROOT / ".github" / "sweep" / (f"{KIND}{'' if FULL else '-basic'}.json" if KIND != "food" or not FULL else "places.json")
+S, N, W, E = (float(x) for x in os.environ.get("BBOX", "35.6990,35.7085,139.5725,139.5875").split(","))
 STEP = 100.0          # マスの間隔(m)
 MAX_CALLS = int(os.environ.get("MAX_CALLS", "500"))
 TYPES = ["restaurant", "cafe", "bar", "bakery", "coffee_shop", "meal_takeaway", "ice_cream_shop", "pub",
          "wine_bar", "dessert_shop", "confectionery", "tea_house"]
 CORE = ["restaurant", "cafe", "bar", "bakery", "meal_takeaway"]
-MASK = ",".join("places." + f for f in ["id", "displayName", "location", "primaryType", "primaryTypeDisplayName",
-                                        "types", "shortFormattedAddress", "businessStatus", "websiteUri",
-                                        "regularOpeningHours.periods"])
+SHOPS = ["store", "clothing_store", "shoe_store", "jewelry_store", "book_store", "gift_shop", "furniture_store",
+         "home_goods_store", "florist", "pet_store", "sporting_goods_store", "electronics_store", "convenience_store",
+         "grocery_store", "liquor_store", "beauty_salon", "hair_salon", "barber_shop", "nail_salon", "spa",
+         "art_gallery", "bicycle_store", "drugstore", "cosmetics_store"]
+SHOPS_CORE = ["store", "clothing_store", "book_store", "beauty_salon", "hair_salon", "barber_shop", "spa", "art_gallery"]
+if KIND == "shops":
+    TYPES, CORE = SHOPS, SHOPS_CORE
+_F = ["id", "displayName", "location", "primaryType", "primaryTypeDisplayName", "types", "shortFormattedAddress",
+      "businessStatus"] + (["websiteUri", "regularOpeningHours.periods"] if FULL else [])
+MASK = ",".join("places." + f for f in _F)
 calls = 0
 
 

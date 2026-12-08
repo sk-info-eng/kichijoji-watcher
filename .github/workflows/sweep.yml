@@ -5,6 +5,15 @@ on:
       max_calls:
         description: "API呼び出しの上限（無料枠を守るため）"
         default: "500"
+      kind:
+        description: "food=飲食店 / shops=物販・美容など"
+        default: "food"
+      fields:
+        description: "full=営業時間・サイト付き（月1,000回まで無料） / basic=場所と種類だけ（月5,000回まで無料）"
+        default: "full"
+      bbox:
+        description: "範囲 南,北,西,東"
+        default: "35.6990,35.7085,139.5725,139.5875"
 permissions:
   contents: write
 concurrency: sweep
@@ -19,11 +28,14 @@ jobs:
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
           MAX_CALLS: ${{ inputs.max_calls }}
+          KIND: ${{ inputs.kind }}
+          FIELDS: ${{ inputs.fields }}
+          BBOX: ${{ inputs.bbox }}
       - name: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add .github/sweep/places.json
+          git add .github/sweep/
           git diff --cached --quiet && exit 0
           git commit -m "sweep: Kichijoji food places (Google Places API)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
