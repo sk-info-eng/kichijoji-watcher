@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:00+09:00",
+ "updated": "2026-12-08T22:01+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -24,6 +24,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-08T10:37+09:00",
@@ -59,6 +60,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-25T10:12+09:00",
@@ -94,6 +96,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-02T10:02+09:00",
@@ -139,6 +142,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-30T23:53+09:00",
@@ -174,6 +178,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -189,16 +194,17 @@
    "yomi": "どうくつや",
    "genre": "ラーメン",
    "hours": {
+    "月": "定休日",
     "火": "11:00〜23:00",
     "水": "11:00〜23:00",
     "木": "11:00〜23:00",
     "金": "11:00〜23:00",
     "土": "11:00〜23:00",
-    "日": "11:00〜23:00",
-    "月": "定休日"
+    "日": "11:00〜23:00"
    },
    "hours_note": null,
-   "hours_src": null,
+   "hours_src": "ig",
+   "hours_from": "月曜定休（祝日の場合は翌火曜）",
    "notices": [],
    "image_post": null
   },
@@ -224,6 +230,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -249,6 +256,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -274,6 +282,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -299,6 +308,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -324,6 +334,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-04T08:40+09:00",
@@ -349,16 +360,17 @@
    "yomi": "かぶな",
    "genre": "和食・寿司",
    "hours": {
-    "火": "17:30〜23:00",
-    "水": "17:30〜23:00",
-    "木": "17:30〜23:00",
-    "金": "17:30〜23:00",
-    "土": "17:30〜23:00",
-    "日": "17:30〜22:30",
-    "月": "定休日"
+    "月": "定休日",
+    "火": "17:30〜23:30",
+    "水": "17:30〜23:30",
+    "木": "17:30〜23:30",
+    "金": "17:30〜23:30",
+    "土": "17:30〜23:30",
+    "日": "17:30〜23:00"
    },
    "hours_note": null,
-   "hours_src": null,
+   "hours_src": "web",
+   "hours_from": "ぐるなび店舗ページ。祝日は17:30〜23:00",
    "notices": [
     {
      "at": "2026-11-19T16:07+09:00",
@@ -394,6 +406,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-02T15:36+09:00",
@@ -429,6 +442,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -454,6 +468,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-24T19:31+09:00",
@@ -489,6 +504,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -514,6 +530,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-03T14:09+09:00",
@@ -585,6 +602,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-18T10:08+09:00",
@@ -612,6 +630,7 @@
    "hours": null,
    "hours_note": "月2日だけ営業（11:30〜17:00）。営業日はInstagramで告知",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -637,6 +656,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -661,7 +681,8 @@
     "日": "11:30〜19:00"
    },
    "hours_note": null,
-   "hours_src": null,
+   "hours_src": "ig",
+   "hours_from": "水曜定休・不定休あり",
    "notices": [
     {
      "at": "2026-11-28T10:17+09:00",
@@ -724,6 +745,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -749,6 +771,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -774,6 +797,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-27T12:01+09:00",
@@ -809,6 +833,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -826,6 +851,7 @@
    "hours": null,
    "hours_note": "不定期営業。営業日はInstagramのピン留め投稿で告知",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -851,6 +877,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -876,6 +903,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -901,6 +929,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -926,6 +955,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -951,6 +981,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-30T17:40+09:00",
@@ -986,6 +1017,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1011,6 +1043,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1036,6 +1069,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1061,6 +1095,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1086,6 +1121,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1111,6 +1147,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1136,6 +1173,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1161,6 +1199,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1186,6 +1225,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1211,6 +1251,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-06T09:22+09:00",
@@ -1282,6 +1323,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1307,6 +1349,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1324,6 +1367,7 @@
    "hours": null,
    "hours_note": "水曜日だけ営業",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1349,6 +1393,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1374,6 +1419,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-06T20:08+09:00",
@@ -1409,6 +1455,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1434,6 +1481,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1458,7 +1506,8 @@
     "日": "17:00〜23:00"
    },
    "hours_note": null,
-   "hours_src": null,
+   "hours_src": "web",
+   "hours_from": "TableCheck予約ページ。昼は6名以上の予約制",
    "notices": [],
    "image_post": null
   },
@@ -1484,6 +1533,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1509,6 +1559,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1534,6 +1585,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1559,6 +1611,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1584,6 +1637,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1609,6 +1663,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1634,6 +1689,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1659,6 +1715,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-01T12:50+09:00",
@@ -1712,6 +1769,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1737,6 +1795,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-03T15:57+09:00",
@@ -1772,6 +1831,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-05T19:27+09:00",
@@ -1807,6 +1867,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1832,6 +1893,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1857,6 +1919,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1882,6 +1945,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1907,6 +1971,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": {
     "at": "2026-12-08T13:46+09:00",
@@ -1935,6 +2000,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1960,6 +2026,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -1985,6 +2052,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2010,6 +2078,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2035,6 +2104,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2060,6 +2130,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2085,6 +2156,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2110,6 +2182,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2135,6 +2208,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2160,6 +2234,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2185,6 +2260,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2210,6 +2286,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2235,6 +2312,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2260,6 +2338,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2285,6 +2364,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2310,6 +2390,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2335,6 +2416,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2358,8 +2440,9 @@
     "日": "12:34〜18:00",
     "月": "定休日"
    },
-   "hours_note": null,
+   "hours_note": "不定休",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2385,6 +2468,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-30T18:56+09:00",
@@ -2420,6 +2504,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2445,6 +2530,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2470,6 +2556,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2495,6 +2582,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2520,6 +2608,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2545,6 +2634,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2562,6 +2652,7 @@
    "hours": null,
    "hours_note": "不定期の夜間販売（クリスベーカリー武蔵野店 18:00〜20:45 など）",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2587,6 +2678,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2612,6 +2704,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2637,6 +2730,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2662,6 +2756,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2687,6 +2782,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2712,6 +2808,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2737,6 +2834,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2762,6 +2860,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2787,6 +2886,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2812,6 +2912,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2837,6 +2938,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2854,6 +2956,7 @@
    "hours": null,
    "hours_note": "ハーモニカ横丁「剛家」で昼間に間借り営業",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2879,6 +2982,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2904,6 +3008,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2929,6 +3034,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2954,6 +3060,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -2979,6 +3086,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3004,6 +3112,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-02T13:47+09:00",
@@ -3039,6 +3148,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3064,6 +3174,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": {
     "at": "2026-12-06T21:52+09:00",
@@ -3092,6 +3203,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3117,6 +3229,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-06T09:45+09:00",
@@ -3153,6 +3266,7 @@
    "hours": null,
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3178,6 +3292,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3203,6 +3318,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3228,6 +3344,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3253,6 +3370,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3278,6 +3396,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3303,6 +3422,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3328,6 +3448,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-01T00:02+09:00",
@@ -3363,6 +3484,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3388,6 +3510,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-08T17:03+09:00",
@@ -3432,6 +3555,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3457,6 +3581,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3482,6 +3607,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3507,6 +3633,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3532,6 +3659,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-02T14:58+09:00",
@@ -3567,6 +3695,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3584,6 +3713,7 @@
    "hours": null,
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3609,6 +3739,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3634,6 +3765,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3659,6 +3791,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3684,6 +3817,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-25T10:19+09:00",
@@ -3711,6 +3845,7 @@
    "hours": null,
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3736,6 +3871,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3761,6 +3897,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3786,6 +3923,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-04T12:20+09:00",
@@ -3848,6 +3986,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3873,6 +4012,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3890,6 +4030,7 @@
    "hours": null,
    "hours_note": "展示開催日のみ営業",
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-04T13:15+09:00",
@@ -3917,6 +4058,7 @@
    "hours": null,
    "hours_note": "展示開催日のみ営業",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3942,6 +4084,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3967,6 +4110,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -3992,6 +4136,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4017,6 +4162,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4042,6 +4188,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4067,6 +4214,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4092,6 +4240,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4117,6 +4266,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4142,6 +4292,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4167,6 +4318,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4192,6 +4344,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4217,6 +4370,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4242,6 +4396,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4267,6 +4422,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4292,6 +4448,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4317,6 +4474,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4342,6 +4500,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4367,6 +4526,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4384,6 +4544,7 @@
    "hours": null,
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4409,6 +4570,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4434,6 +4596,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4459,6 +4622,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4484,6 +4648,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4509,6 +4674,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4534,6 +4700,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4559,6 +4726,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4584,6 +4752,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4609,6 +4778,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4634,6 +4804,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4659,6 +4830,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4684,6 +4856,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4709,6 +4882,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4734,6 +4908,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4759,6 +4934,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4784,6 +4960,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4809,6 +4986,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4834,6 +5012,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4859,6 +5038,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4884,6 +5064,7 @@
    },
    "hours_note": null,
    "hours_src": "ig",
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4909,6 +5090,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4934,6 +5116,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4959,6 +5142,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -4984,6 +5168,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5009,6 +5194,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5034,6 +5220,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5059,6 +5246,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5084,6 +5272,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-07T13:46+09:00",
@@ -5122,6 +5311,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5147,6 +5337,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-12-01T15:22+09:00",
@@ -5182,6 +5373,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5199,6 +5391,7 @@
    "hours": null,
    "hours_note": "公演によって異なります",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5216,6 +5409,7 @@
    "hours": null,
    "hours_note": "公演によって異なります",
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5241,6 +5435,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5266,6 +5461,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [
     {
      "at": "2026-11-23T21:21+09:00",
@@ -5310,6 +5506,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   },
@@ -5335,6 +5532,7 @@
    },
    "hours_note": null,
    "hours_src": null,
+   "hours_from": null,
    "notices": [],
    "image_post": null
   }
