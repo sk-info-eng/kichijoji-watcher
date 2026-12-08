@@ -4,7 +4,7 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto
 header{padding:16px 16px 4px;max-width:720px;margin:auto}
 h1{font-size:1.3rem;margin:0}
 .sub{color:var(--muted);font-size:.85rem;margin:4px 0}
-nav{display:flex;gap:6px;padding:8px 16px;max-width:720px;margin:auto;position:sticky;top:0;background:var(--bg);z-index:2;overflow-x:auto}
+nav{display:flex;gap:6px;padding:8px 16px;max-width:720px;margin:auto;overflow-x:auto}
 .tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:.9rem;white-space:nowrap;cursor:pointer}
 .tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
 main{max-width:720px;margin:auto;padding:8px 16px 40px}
@@ -31,7 +31,7 @@ code{background:#eee;padding:1px 6px;border-radius:4px}
 .card.flash{animation:flash 1.2s}
 @keyframes flash{0%{background:#fff3cd}100%{background:#fff}}
 .leaflet-popup-content{font-size:.85rem;margin:10px 12px}
-#tools{position:sticky;top:44px;z-index:3;background:var(--bg);padding:4px 0 2px}
+#tools{padding:4px 0 2px}
 .search{position:relative}
 .search input{width:100%;font-size:16px;padding:10px 36px 10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .search button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:none;background:none;font-size:1rem;color:var(--muted);cursor:pointer;padding:6px}
