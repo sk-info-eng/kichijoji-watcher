@@ -45,7 +45,7 @@
     if ((yest || []).some(([a, b]) => b > 1440 && now + 1440 < b)) return true;
     return false;
   }
-  const SRC = { places: "Googleマップ（公式API）", ig: "お店のInstagramプロフィール", web: "お店の掲載ページ" };
+  const SRC = { places: "Googleマップ（公式API）", places_sweep: "Googleマップ（公式API）", ig: "お店のInstagramプロフィール", web: "お店の掲載ページ" };
   function hoursHtml(s) {
     if (!s.hours) return s.hours_note ? `<p class="hours muted">🕒 ${esc(s.hours_note)}</p>` : "";
     const d = jstNow(), w = WD[d.getDay()], t = s.hours[w] || "情報なし", o = openNow(s);
@@ -69,7 +69,9 @@
         </div>`).join("");
     } else if (s.status === "ok") {
       body = `<p class="muted">この3週間、休業などのお知らせは見つかっていません。</p>`;
-    } else if (s.status === "no_ig" || s.status === "unavailable") {
+    } else if (s.status === "no_ig") {
+      body = `<p class="muted">Instagramが未登録のため、臨時休業のお知らせは表示されません（場所と営業時間のみ）。</p>`;
+    } else if (s.status === "unavailable") {
       body = `<p class="muted">このお店のInstagramは自動取得できないため、お知らせは表示されません。</p>`;
     } else {
       body = `<p class="muted">まだ取得できていません。</p>`;
@@ -78,6 +80,7 @@
     const links = [];
     if (s.lat != null) links.push(`<button class="maplink" data-map="${esc(s.id)}">📍 地図で見る</button>`);
     if (s.ig) links.push(`<a href="https://www.instagram.com/${esc(s.ig)}/" target="_blank" rel="noopener">Instagram</a>`);
+    if (s.web) links.push(`<a href="${esc(s.web)}" target="_blank" rel="noopener">公式サイト ↗</a>`);
     if (s.x) links.push(`<a href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener">X</a>`);
     if (s.lat != null) links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" target="_blank" rel="noopener">道順 ↗</a>`);
     if (fav && s.topic) links.push(`<button data-topic="${esc(s.topic)}">🔔 通知を受け取る</button>`);
@@ -278,7 +281,7 @@
     const hj = await hoursP;
     if (hj && hj.shops) for (const s of d.shops) {
       if (hj.shops[s.id]) { s.hours = hj.shops[s.id]; s.hours_src = "places"; }
-      else if (s.hours_src !== "ig" && s.hours_src !== "web") delete s.hours;
+      else if (!["ig", "web", "places_sweep"].includes(s.hours_src)) delete s.hours;
     }
     data = d;
     $("updated").textContent = `（最終更新 ${fmt(d.updated)}）`;
