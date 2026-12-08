@@ -13,6 +13,17 @@
   // ひらがな・カタカナ・全角半角・大文字小文字の違いを無視して比べる
   const norm = (s) => String(s || "").normalize("NFKC").toLowerCase()
     .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[\s・\-ー_/.!！]/g, "");
+  // ひらがな→ローマ字（ゆれを吸収した形）
+  const KR = {"きゃ":"kya","きゅ":"kyu","きょ":"kyo","しゃ":"sya","しゅ":"syu","しぇ":"sye","しょ":"syo","ちゃ":"tya","ちゅ":"tyu","ちぇ":"tye","ちょ":"tyo","にゃ":"nya","にゅ":"nyu","にょ":"nyo","ひゃ":"hya","ひゅ":"hyu","ひょ":"hyo","みゃ":"mya","みゅ":"myu","みょ":"myo","りゃ":"rya","りゅ":"ryu","りょ":"ryo","ぎゃ":"gya","ぎゅ":"gyu","ぎょ":"gyo","じゃ":"zya","じゅ":"zyu","じぇ":"zye","じょ":"zyo","びゃ":"bya","びゅ":"byu","びょ":"byo","ぴゃ":"pya","ぴゅ":"pyu","ぴょ":"pyo","ふぁ":"ha","ふぃ":"hi","ふぇ":"he","ふぉ":"ho","てぃ":"ti","でぃ":"di","うぃ":"wi","うぇ":"we","うぉ":"wo","ゔぁ":"ba","ゔぃ":"bi","ゔぇ":"be","ゔぉ":"bo",
+    "あ":"a","い":"i","う":"u","え":"e","お":"o","か":"ka","き":"ki","く":"ku","け":"ke","こ":"ko","さ":"sa","し":"si","す":"su","せ":"se","そ":"so","た":"ta","ち":"ti","つ":"tu","て":"te","と":"to","な":"na","に":"ni","ぬ":"nu","ね":"ne","の":"no","は":"ha","ひ":"hi","ふ":"hu","へ":"he","ほ":"ho","ま":"ma","み":"mi","む":"mu","め":"me","も":"mo","や":"ya","ゆ":"yu","よ":"yo","ら":"ra","り":"ri","る":"ru","れ":"re","ろ":"ro","わ":"wa","を":"o","ん":"n",
+    "が":"ga","ぎ":"gi","ぐ":"gu","げ":"ge","ご":"go","ざ":"za","じ":"zi","ず":"zu","ぜ":"ze","ぞ":"zo","だ":"da","ぢ":"zi","づ":"zu","で":"de","ど":"do","ば":"ba","び":"bi","ぶ":"bu","べ":"be","ぼ":"bo","ぱ":"pa","ぴ":"pi","ぷ":"pu","ぺ":"pe","ぽ":"po","ゔ":"bu","ぁ":"a","ぃ":"i","ぅ":"u","ぇ":"e","ぉ":"o","ゃ":"ya","ゅ":"yu","ょ":"yo","ゎ":"wa"};
+  // ローマ字の書き方のゆれ（shi/si, chi/ti, fu/hu, ji/zi, 伸ばす音, 小さいっ）をそろえる
+  const romaFold = (r) => r.replace(/sh(?=[aiueo])/g, (m) => "sy").replace(/si/g, "si").replace(/ch(?=[aiueo])/g, "ty").replace(/tsu/g, "tu").replace(/f(?=[aiueo])/g, "h")
+    .replace(/j(?=[aiueo])/g, "zy").replace(/zyi/g, "zi").replace(/syi/g, "si").replace(/tyi/g, "ti").replace(/v/g, "b").replace(/l/g, "r").replace(/c(?=[aou])/g, "k").replace(/m(?=[bp])/g, "n")
+    .replace(/ou/g, "o").replace(/ei/g, "e").replace(/([a-z])\1+/g, "$1").replace(/h(?=$|[^aiueoy])/g, "");
+  const toRoma = (h) => { let o = ""; for (let i = 0; i < h.length; i++) { const two = KR[h.slice(i, i + 2)]; if (two) { o += two; i++; continue; } o += h[i] === "っ" ? "" : (KR[h[i]] ?? h[i]); } return romaFold(o); };
+  const searchKey = (s) => s._key || (s._key = [norm(s.name), norm(s.yomi), norm(s.genre), norm(s.ig), toRoma(norm(s.yomi)), toRoma(norm(s.genre)), toRoma(norm(s.name)), romaFold(norm(s.ig))].join("|"));
+  const matchQ = (s, q) => q.split(/\s+/).filter(Boolean).every((w) => { const n = norm(w); const k = searchKey(s); return k.includes(n) || (n.length >= 2 && k.includes(toRoma(n))); });
   const rowOf = (s) => { const c = norm(s.yomi || s.name)[0] || ""; for (const [h, cs] of ROWS) if (cs.includes(c)) return h; return "英数"; };
 
   function toast(msg) {
@@ -49,9 +60,9 @@
   function hoursHtml(s) {
     if (!s.hours) return s.hours_note ? `<p class="hours muted">🕒 ${esc(s.hours_note)}</p>` : "";
     const d = jstNow(), w = WD[d.getDay()], t = s.hours[w] || "情報なし", o = openNow(s);
-    const st = o === true ? '<span class="open">営業中</span>' : o === false ? '<span class="closed">営業時間外</span>' : "";
-    const week = ["月", "火", "水", "木", "金", "土", "日"].map((x) => `<tr class="${x === w ? "today" : ""}"><th>${x}</th><td>${esc(s.hours[x] || "—")}</td></tr>`).join("");
-    return `<details class="hours"><summary>🕒 今日(${w}) ${esc(t)} ${st}</summary><table>${week}</table><p class="muted">通常の営業時間です（${esc(SRC[s.hours_src] || "Googleマップ・お店のプロフィール")}より${s.hours_from ? "。" + esc(s.hours_from) : ""}）。臨時休業などは上のお知らせを確認してください。</p></details>`;
+    const dc = (v) => v === "定休日" ? ' class="holiday"' : "";
+    const week = ["月", "火", "水", "木", "金", "土", "日"].map((x) => `<tr class="${x === w ? "today" : ""}"><th>${x}</th><td${dc(s.hours[x])}>${esc(s.hours[x] || "—")}</td></tr>`).join("");
+    return `<details class="hours"><summary>🕒 今日(${w}) <span${dc(t)}>${esc(t)}</span></summary><table>${week}</table><p class="muted">通常の営業時間です（${esc(SRC[s.hours_src] || "Googleマップ・お店のプロフィール")}より${s.hours_from ? "。" + esc(s.hours_from) : ""}）。臨時休業などは上のお知らせを確認してください。</p></details>`;
   }
   const isRecent = (n) => (Date.now() - new Date(n.at)) / 864e5 <= 3;
   const hasAlert = (s) => s.notices.length && isRecent(s.notices[0]);
@@ -72,7 +83,7 @@
     if (!hasAlert(s)) {
       const o = openNow(s), todayH = s.hours ? s.hours[WD[jstNow().getDay()]] : null;
       const st = o === true ? `<p class="state open">🟢 通常営業中！</p>`
-        : o === false ? (todayH === "定休日" ? `<p class="state closed">本日定休日</p>` : `<p class="state closed">営業時間外</p>`)
+        : o === false ? (todayH === "定休日" ? `<p class="state closed holiday">本日定休日</p>` : `<p class="state closed">営業時間外</p>`)
         : "";
       const watch = s.status === "ok" ? "" : `<span class="muted">（臨時休業のお知らせは確認できない店です）</span>`;
       body = (st ? st.replace("</p>", ` ${watch}</p>`) : (watch ? `<p class="muted">営業時間の情報なし ${watch}</p>` : "")) + body;
@@ -180,32 +191,33 @@
   }
 
   // ---------- 絞り込みと一覧 ----------
-  function filtered() {
+  const isOpenNow = (s) => openNow(s) === true && !(hasAlert(s) && s.notices[0].kinds.includes("休業"));
+  function filtered(skip) {
     let shops = data.shops.slice();
     if (mode === "fav") shops = shops.filter((s) => favs.has(s.id));
-    if (query) { const q = norm(query); shops = shops.filter((s) => norm(s.name).includes(q) || norm(s.yomi).includes(q) || norm(s.genre).includes(q) || norm(s.ig).includes(q)); }
-    if (genre) shops = shops.filter((s) => s.genre === genre);
-    if (onlyAlert) shops = shops.filter(hasAlert);
-    if (onlyOpen) shops = shops.filter((s) => openNow(s) === true && !(hasAlert(s) && s.notices[0].kinds.includes("休業")));
+    if (query) shops = shops.filter((s) => matchQ(s, query));
+    if (genre && skip !== "genre") shops = shops.filter((s) => s.genre === genre);
+    if (onlyAlert && skip !== "alert") shops = shops.filter(hasAlert);
+    if (onlyOpen && skip !== "open") shops = shops.filter(isOpenNow);
     if (sortBy === "kana") shops.sort((a, b) => norm(a.yomi || a.name).localeCompare(norm(b.yomi || b.name), "ja"));
     else shops.sort((a, b) => (b.notices[0]?.at || "").localeCompare(a.notices[0]?.at || ""));
     return shops;
   }
   function renderChips() {
     const genres = [...new Set(data.shops.map((s) => s.genre).filter(Boolean))];
-    const nAlert = data.shops.filter(hasAlert).length;
+    const nAlert = filtered("alert").filter(hasAlert).length, nOpen = filtered("open").filter(isOpenNow).length;
+    const gBase = filtered("genre"), gN = {}; for (const s of gBase) gN[s.genre] = (gN[s.genre] || 0) + 1;
     $("chips").innerHTML =
-      `<button class="chip ${sortBy === "kana" ? "on" : ""}" data-sort="kana">あいうえお順</button>` +
+      `<button class="chip ${sortBy === "kana" ? "on" : ""}" data-sort="kana">五十音順</button>` +
       `<button class="chip ${sortBy === "new" ? "on" : ""}" data-sort="new">お知らせが新しい順</button>` +
       `<button class="chip ${onlyAlert ? "on" : ""}" data-alert="1">⚠ 3日以内にお知らせ (${nAlert})</button>` +
-      (data.shops.some((s) => s.hours) ? `<button class="chip ${onlyOpen ? "on" : ""}" data-open="1">🕒 いま営業中</button>` : "") +
-      `<button class="chip ${genre ? "" : "on"}" data-genre="">ジャンル: すべて</button>` +
-      genres.map((g) => `<button class="chip ${genre === g ? "on" : ""}" data-genre="${esc(g)}">${esc(g)}</button>`).join("");
+      (data.shops.some((s) => s.hours) ? `<button class="chip ${onlyOpen ? "on" : ""}" data-open="1">🕒 いま営業中 (${nOpen})</button>` : "") +
+      genres.map((g) => `<button class="chip ${genre === g ? "on" : ""}" data-genre="${esc(g)}">${esc(g)} (${gN[g] || 0})</button>`).join("");
   }
   function renderList(shops) {
     if (!shops.length) {
       $("list").innerHTML = mode === "fav" && !favs.size
-        ? `<div class="empty">まだお気に入りがありません。<br>「あいうえお順」で ☆ を押して追加してください。</div>`
+        ? `<div class="empty">まだお気に入りがありません。<br>「五十音順」で ☆ を押して追加してください。</div>`
         : `<div class="empty">条件に合うお店が見つかりません。</div>`;
       $("kana").innerHTML = "";
       return;
@@ -243,7 +255,7 @@
     const row = e.target.closest("[data-row]");
     if (row) { e.preventDefault(); kanaRow = row.dataset.row; if (query) { query = ""; $("q").value = ""; } render(); return; }
     const g = e.target.closest("[data-genre]");
-    if (g) { genre = g.dataset.genre; render(); return; }
+    if (g) { genre = genre === g.dataset.genre ? "" : g.dataset.genre; render(); return; }
     const so = e.target.closest("[data-sort]");
     if (so) { sortBy = so.dataset.sort; render(); return; }
     if (e.target.closest("[data-alert]")) { onlyAlert = !onlyAlert; render(); return; }
