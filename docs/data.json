@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:01+09:00",
+ "updated": "2026-12-09T19:01+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -434,6 +434,15 @@
    "place_id": null,
    "web": null,
    "notices": [
+    {
+     "at": "2026-12-09T16:29+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "12月9日（水曜日）、本日は仕込のため休業いたします。どうぞよろしくお願いいたします。",
+     "url": "https://www.instagram.com/p/DguC4QghRYB/",
+     "channel": "ig_feed"
+    },
     {
      "at": "2026-12-02T15:36+09:00",
      "kinds": [
@@ -1493,7 +1502,17 @@
    "hours_from": null,
    "place_id": null,
    "web": null,
-   "notices": [],
+   "notices": [
+    {
+     "at": "2026-12-09T18:57+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "年末年始の営業日のお知らせです🎍\n浜尚は12/30（水）まで営業、12/31（木）は貸切、1/1（金）はお休みです。\n1/2（土）から営業し、1/5（火）〜7（木）はお休み、1/8（金）から通常どおりです。\n今年もありがとうございました。新しい年もよろしくお願いいたします🐟\n夜22時からの「のんでにゃ」の営業日も、画像に載せています。",
+     "url": "https://www.instagram.com/p/DguTvRMPENl/",
+     "channel": "ig_feed"
+    }
+   ],
    "image_post": null
   },
   {
