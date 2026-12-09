@@ -4,40 +4,57 @@
 <meta charset="utf-8">
 <meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>吉祥寺 臨時休業ウォッチャー</title>
-<meta name="description" content="吉祥寺の個人店の臨時休業・時短・売り切れのお知らせを毎日まとめてチェック">
+<title>吉祥寺 臨時休業ウォッチャー｜お店の臨時休業・時短・売り切れをまとめてチェック</title>
+<meta name="theme-color" content="#1f6f72">
+<link rel="canonical" href="https://hikematome.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6f72'/%3E%3Cpath d='M7 13.5 9 8h14l2 5.5M8 14v10h16V14' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='11.5' y='16.5' width='9' height='4.5' rx='1' fill='%23ffd36e'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="吉祥寺 臨時休業ウォッチャー">
+<meta property="og:title" content="吉祥寺 臨時休業ウォッチャー">
+<meta property="og:description" content="吉祥寺の飲食店の臨時休業・時短・売り切れのお知らせを自動でまとめてチェック。お気に入りのお店はスマホに通知も。">
+<meta property="og:url" content="https://hikematome.com/">
+<meta name="twitter:card" content="summary">
+<meta name="description" content="吉祥寺の飲食店の臨時休業・時短・売り切れのお知らせを自動でまとめてチェック。お気に入りのお店はスマホに通知も。">
 <meta name="google-adsense-account" content="ca-pub-5697674722051274">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5697674722051274" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
-<header>
-  <h1>吉祥寺 臨時休業ウォッチャー</h1>
-  <p class="sub">お店の公式Instagramから「臨時休業・時短・売り切れ」のお知らせを自動で集めています。<span id="updated"></span></p>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f6f72"/><path d="M7 13.5 9 8h14l2 5.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M8 14v10h16V14" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><rect x="11.5" y="16.5" width="9" height="4.5" rx="1" fill="#ffd36e"/></svg><span><small>吉祥寺</small>臨時休業ウォッチャー</span></a>
+    <p class="lead">吉祥寺の飲食店が出す「臨時休業・時短・売り切れ」のお知らせを、お店のInstagramなどから自動で集めています。行く前のチェックにどうぞ。</p>
+    <div class="stats">
+      <div><b id="st-shops">—</b><span>掲載店</span></div>
+      <button id="st-alert-box" type="button" title="お知らせのある店だけ表示"><b id="st-alert">—</b><span>休業などのお知らせ</span></button>
+      <div><b id="updated">—</b><span>最終更新</span></div>
+    </div>
+  </div>
 </header>
-<nav>
-  <button id="tab-fav" class="tab active">★ お気に入り</button>
+<nav class="wrap tabs" aria-label="表示の切り替え">
+  <button id="tab-fav" class="tab active">お気に入り</button>
   <button id="tab-all" class="tab">五十音順（全店）</button>
-  <button id="tab-help" class="tab">🔔 通知の受け取り方</button>
+  <button id="tab-help" class="tab">通知の受け取り方</button>
 </nav>
 <main>
   <div id="tools">
-    <div class="search"><input id="q" type="search" placeholder="🔍 店名で探す（例：ラーメン、カフェ、ひまり）" autocomplete="off" enterkeyhint="search"><button id="q-clear" aria-label="消す" hidden>✕</button></div>
+    <div class="search"><input id="q" type="search" placeholder="店名・ジャンルで探す（ローマ字もOK）" autocomplete="off" enterkeyhint="search"><button id="q-clear" aria-label="消す" hidden>×</button></div>
     <div id="chips" class="chips"></div>
     <div id="count" class="muted"></div>
   </div>
-  <div id="map-wrap"><div id="map"></div><button id="map-big" class="map-btn" title="地図を大きく">⤢ 大きく</button></div>
+  <div id="map-wrap"><div id="map"></div><button id="map-big" class="map-btn" title="地図を大きく">大きく</button></div>
   <div class="ad-slot" id="ad-top"><!-- AD_TOP --></div>
   <div id="kana" class="kana"></div>
   <section id="list"></section>
   <section id="help" hidden>
     <h2>スマホに通知を届ける（無料）</h2>
+    <p class="note">お気に入りに入れたお店のカードに「通知を受け取る」ボタンが出ます。</p>
     <ol>
       <li>無料アプリ <b>ntfy</b> を入れます（<a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a> / <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a>）。アカウント登録は不要です。</li>
-      <li>お店の「🔔 通知を受け取る」を押すと、そのお店の<b>通知チャンネル名</b>がコピーされます。</li>
+      <li>お店の「通知を受け取る」を押すと、そのお店の<b>通知チャンネル名</b>がコピーされます。</li>
       <li>ntfyアプリの「＋」を押し、チャンネル名を貼り付けて「Subscribe」。</li>
     </ol>
     <p>これで、そのお店が休業などを投稿すると通知が届きます（1日数回チェック）。</p>
@@ -59,9 +76,17 @@
   </section>
   <div class="ad-slot" id="ad-bottom"><!-- AD_BOTTOM --></div>
 </main>
+<footer class="site">
+  <div class="wrap">
+    <div class="brand small"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f6f72"/><path d="M7 13.5 9 8h14l2 5.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M8 14v10h16V14" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><rect x="11.5" y="16.5" width="9" height="4.5" rx="1" fill="#ffd36e"/></svg><span>吉祥寺 臨時休業ウォッチャー</span></div>
+    <nav class="flinks"><a href="#" data-goto="help">通知の受け取り方</a><a href="#privacy" data-goto="help">プライバシーポリシー</a><a href="#privacy" data-goto="help">運営者・お問い合わせ</a></nav>
+    <p class="note">お知らせは各店の公開情報から自動で判定しています。最新の情報は各店の発信をご確認ください。地図 &copy; OpenStreetMap contributors</p>
+    <p class="note">&copy; 2026 吉祥寺 臨時休業ウォッチャー</p>
+  </div>
+</footer>
 <div id="toast" hidden></div>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=16"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>
