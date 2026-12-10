@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:03+09:00",
+ "updated": "2026-12-10T11:03+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -656,22 +656,7 @@
    "hours_from": null,
    "place_id": null,
    "web": null,
-   "notices": [
-    {
-     "at": "2026-11-18T10:08+09:00",
-     "kinds": [
-      "休業"
-     ],
-     "text": "吉祥寺MojoCafe\n2026年11月後半のスケジュールです。\n\n11月18日（水）は臨時休業です。\n定休日は、月曜と火曜日\n（祝日に関係なく）\n\n特にイベントなどの特別営業はありません。\n皆様のお越しをお待ちしております。\n\nmusicbar&dining吉祥寺MojoCafe",
-     "url": "https://www.instagram.com/p/Df3ShZozNY8/",
-     "channel": "ig_feed",
-     "hits": [
-      "臨時休業",
-      "スケジュール"
-     ],
-     "today": false
-    }
-   ],
+   "notices": [],
    "image_post": null
   },
   {
