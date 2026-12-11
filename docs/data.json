@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:02+09:00",
+ "updated": "2026-12-11T14:01+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -1794,8 +1794,8 @@
    "x": null,
    "topic": "kjwatch7q-kichijojidonburi",
    "status": "ok",
-   "lat": null,
-   "lng": null,
+   "lat": 35.702804,
+   "lng": 139.578891,
    "yomi": "きちじょうじどんぶり",
    "genre": "和食・寿司",
    "hours": {
@@ -10678,7 +10678,21 @@
    "hours_from": null,
    "place_id": "ChIJCTUNo5TvGGAR2bWoEILB9AU",
    "web": "https://musashino-dairy.com/?fbclid=PAAaarP63ueq93Cqw5z74fBADAFznElaKvEo58ggtzwFfURTvXMKCgwifPo4M",
-   "notices": [],
+   "notices": [
+    {
+     "at": "2026-12-11T11:59+09:00",
+     "kinds": [
+      "休業"
+     ],
+     "text": "今週からお店はお休みをいただいております🥛\n次は1/23にオープンします。\n\nお休みの間でも、店前の自販機でクラフトミルクは\nお取り扱いしてます🐮\n\n今週は、\n和歌山•南海「黒沢牧場」\n東京•府中「東京農工大学農学部」",
+     "url": "https://www.instagram.com/p/Dgythskk60M/",
+     "channel": "ig_feed",
+     "hits": [
+      "お休みをいただ"
+     ],
+     "today": false
+    }
+   ],
    "image_post": null
   },
   {
@@ -11008,8 +11022,8 @@
    "x": "yebisu_kichi",
    "topic": "kjwatch7q-s5674013237",
    "status": "no_ig",
-   "lat": null,
-   "lng": null,
+   "lat": 35.704266,
+   "lng": 139.578136,
    "yomi": "じゅうびあほーるきちじょうじ",
    "genre": "居酒屋・バー",
    "hours": null,
@@ -22142,8 +22156,8 @@
    "x": null,
    "topic": "kjwatch7q-s468d2f040d",
    "status": "no_ig",
-   "lat": null,
-   "lng": null,
+   "lat": 35.702253,
+   "lng": 139.579678,
    "yomi": "しんじだいきちじょうじえききたぐちむさしとうりみせ",
    "genre": "居酒屋・バー",
    "hours": null,
