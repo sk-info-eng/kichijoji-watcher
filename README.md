@@ -5,3 +5,9 @@
 サイト: https://sk-info-eng.github.io/kichijoji-watcher/
 
 `docs/` がGitHub Pagesで公開されます。`docs/data.json` は運営者のPCから自動更新されます。
+
+## データの出どころ
+
+- お店の位置：OpenStreetMap（© OpenStreetMap contributors, ODbL）
+- 営業時間：お店自身のInstagramプロフィール・掲載ページ
+- Googleのデータ（Places API）は、規約に合わせて保存・表示しません（Googleマップへのリンクだけ）。
