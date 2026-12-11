@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:01+09:00",
+ "updated": "2026-12-11T15:02+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -16647,7 +16647,10 @@
    "place_id": "ChIJtVGnVCTvGGARcb9gLrdQjm8",
    "web": "https://www.aux-magnifique.com/",
    "notices": [],
-   "image_post": null
+   "image_post": {
+    "at": "2026-12-11T14:44+09:00",
+    "url": "https://www.instagram.com/p/DgzAZ1SB4rZ/"
+   }
   },
   {
    "id": "s9eb9f69462",
