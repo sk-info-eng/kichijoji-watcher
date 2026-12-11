@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:01+09:00",
+ "updated": "2026-12-11T17:02+09:00",
  "all_topic": "kjwatch7q-all",
  "shops": [
   {
@@ -348,23 +348,7 @@
    "hours_from": "ぐるなび店舗ページ。祝日は17:30〜23:00",
    "place_id": null,
    "web": null,
-   "notices": [
-    {
-     "at": "2026-11-19T16:07+09:00",
-     "kinds": [
-      "休業"
-     ],
-     "text": "酒と料理 吉祥寺かぶ菜\n\n【臨時休業のお知らせ】\nいつもご利用いただき\nありがとうございます\n誠に勝手ながら\n11月29日（日曜日）\nお休みします\nどうぞよろしくお願いいたします\n\nご予約はお電話ください。\nご来店お待ちしております。\n📞 0422-21-7514",
-     "url": "https://www.instagram.com/p/Df6f2PqOKs2/",
-     "channel": "ig_feed",
-     "hits": [
-      "臨時休業",
-      "お休みします",
-      "休業のお知らせ"
-     ],
-     "today": false
-    }
-   ],
+   "notices": [],
    "image_post": null
   },
   {
