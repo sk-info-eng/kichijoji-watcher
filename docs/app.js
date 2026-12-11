@@ -36,7 +36,7 @@
     const w = "日月火水木金土"[d.getDay()];
     return `${d.getMonth() + 1}/${d.getDate()}(${w}) ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
   }
-  // ---------- 通常の営業時間（Googleマップより） ----------
+  // ---------- 通常の営業時間（お店自身のInstagram・掲載ページより。Googleのデータは使わない） ----------
   const WD = ["日", "月", "火", "水", "木", "金", "土"];
   const jstNow = () => { const d = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000); return d; };
   const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
@@ -57,13 +57,13 @@
     if ((yest || []).some(([a, b]) => b > 1440 && now + 1440 < b)) return true;
     return false;
   }
-  const SRC = { places: "Googleマップ（公式API）", places_sweep: "Googleマップ（公式API）", ig: "お店のInstagramプロフィール", web: "お店の掲載ページ" };
+  const SRC = { ig: "お店のInstagramプロフィール", web: "お店の掲載ページ" };
   function hoursHtml(s) {
     if (!s.hours) return s.hours_note ? `<p class="hours muted">${IC.clock} ${esc(s.hours_note)}</p>` : "";
     const d = jstNow(), w = WD[d.getDay()], t = s.hours[w] || "情報なし", o = openNow(s);
     const dc = (v) => v === "定休日" ? ' class="holiday"' : "";
     const week = ["月", "火", "水", "木", "金", "土", "日"].map((x) => `<tr class="${x === w ? "today" : ""}"><th>${x}</th><td${dc(s.hours[x])}>${esc(s.hours[x] || "—")}</td></tr>`).join("");
-    return `<details class="hours"><summary>${IC.clock}今日(${w}) <span${dc(t)}>${esc(t)}</span></summary><table>${week}</table><p class="muted">通常の営業時間です（${esc(SRC[s.hours_src] || "Googleマップ・お店のプロフィール")}より${s.hours_from ? "。" + esc(s.hours_from) : ""}）。臨時休業などは上のお知らせを確認してください。</p></details>`;
+    return `<details class="hours"><summary>${IC.clock}今日(${w}) <span${dc(t)}>${esc(t)}</span></summary><table>${week}</table><p class="muted">通常の営業時間です（${esc(SRC[s.hours_src] || "お店のプロフィール")}より${s.hours_from ? "。" + esc(s.hours_from) : ""}）。臨時休業などは上のお知らせを確認してください。</p></details>`;
   }
   const isRecent = (n) => (Date.now() - new Date(n.at)) / 864e5 <= 3;
   // 日付（日本時間）を YYYY-MM-DD で
@@ -120,7 +120,9 @@
     if (s.ig) links.push(`<a href="https://www.instagram.com/${esc(s.ig)}/" target="_blank" rel="noopener">${IC.ig}Instagram</a>`);
     if (s.web) links.push(`<a href="${esc(s.web)}" target="_blank" rel="noopener">公式サイト${IC.ext}</a>`);
     if (s.x) links.push(`<a href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener">X${IC.ext}</a>`);
-    if (s.lat != null) links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" target="_blank" rel="noopener">${IC.route}道順</a>`);
+    // Googleマップへはリンクだけ（位置や営業時間はGoogleマップ側で見てもらう）
+    const gq = encodeURIComponent(s.place_id ? s.name : s.name + " 吉祥寺");
+    links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${gq}${s.place_id ? "&query_place_id=" + encodeURIComponent(s.place_id) : ""}" target="_blank" rel="noopener">${IC.route}Googleマップ</a>`);
     if (fav && s.topic) links.push(`<button data-topic="${esc(s.topic)}">${IC.bell}通知を受け取る</button>`);
     return `<div class="card ${hasAlert(s) ? "alert" : ""}" id="card-${esc(s.id)}">
       <div class="row"><span class="name">${esc(s.name)}${s.genre ? `<span class="genre">${esc(s.genre)}</span>` : ""}</span>
@@ -135,6 +137,7 @@
   const markers = {};
   function initMap() {
     map = L.map($("map"), { scrollWheelZoom: false, tap: true, zoomControl: true, attributionControl: true }).setView([35.7035, 139.5795], 16);
+    map.attributionControl.addAttribution('お店の位置 &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>');
     const pale = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
     const osm = L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg", {
@@ -319,14 +322,9 @@
   $("tab-all").onclick = () => { mode = "all"; render(); };
   $("tab-help").onclick = () => { mode = "help"; render(); };
 
-  // 営業時間は GitHub Actions が Google Places API（公式）で月1回取った hours.json を優先する
-  const hoursP = fetch("hours.json?" + Date.now()).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  fetch("data.json?" + Date.now()).then((r) => r.json()).then(async (d) => {
-    const hj = await hoursP;
-    if (hj && hj.shops) for (const s of d.shops) {
-      if (hj.shops[s.id]) { s.hours = hj.shops[s.id]; s.hours_src = "places"; }
-      else if (!["ig", "web", "places_sweep"].includes(s.hours_src)) delete s.hours;
-    }
+  // 営業時間はお店自身の発信から取ったものだけ出す（Googleの規約で保存・転載できないため）
+  fetch("data.json?" + Date.now()).then((r) => r.json()).then((d) => {
+    for (const s of d.shops) if (!["ig", "web"].includes(s.hours_src)) delete s.hours;
     data = d;
     $("updated").textContent = fmt(d.updated); $("st-shops").textContent = d.shops.length.toLocaleString(); $("st-alert").textContent = d.shops.filter(hasAlert).length;
     if (d.all_topic) $("all-topic-box").innerHTML = `全店まとめて受け取るチャンネル：<code>${esc(d.all_topic)}</code> <a href="${ntfyUrl(d.all_topic)}" target="_blank" rel="noopener">ブラウザで開く${IC.ext}</a>`;
