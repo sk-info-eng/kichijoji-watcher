@@ -137,7 +137,7 @@
   const markers = {};
   function initMap() {
     map = L.map($("map"), { scrollWheelZoom: false, tap: true, zoomControl: true, attributionControl: true }).setView([35.7035, 139.5795], 16);
-    map.attributionControl.addAttribution('お店の位置 &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>');
+    map.attributionControl.addAttribution('お店の位置 &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>・住所から<a href="https://www.gsi.go.jp/" target="_blank">国土地理院</a>');
     const pale = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
     const osm = L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg", {
